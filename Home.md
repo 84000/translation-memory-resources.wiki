@@ -1,8 +1,8 @@
 # **84000 Translation Memory Resources**
 **CONTENTS**
-1. [Objectives](# 1. Objectives:)
-2. [Documentation](# 2. Documentation:)
-3. [Instructions for TM Editors](# 3. Instructions for TM Editors:)
+1. [Objectives](https://github.com/84000/translation-memory-resources/wiki#1-objectives)
+2. [Documentation](https://github.com/84000/translation-memory-resources/wiki#2-documentation)
+3. [Instructions for TM Editors](https://github.com/84000/translation-memory-resources/wiki#3-instructions-for-tm-editors)
 
 # 1. Objectives:
 
