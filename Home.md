@@ -1,4 +1,9 @@
-# **84000 Translation Memory Project**
+# **84000 Translation Memory Resources**
+**CONTENTS**
+1. [Objectives](# 1. Objectives:)
+2. [Documentation](# 2. Documentation:)
+3. [Instructions for TM Editors](# 3. Instructions for TM Editors:)
+
 # 1. Objectives:
 
 The purpose of this project is to create simple phrase-by-phrase, English-Tibetan translation memories by aligning 84000's published English translations with the Tibetan source texts found in the eKangyur (based on the Derge edition of the Kangyur). Our objective is to (1) create TMs as a resource to used on CAT platforms such as OmegaT, and (2) create useful data for other digital Tibetan tools and projects such as word alingers, spell checkers, translation machine learning, and perhaps aligning our Tibetan-English segments with segments created by other groups who are creating canonical TMs from Chinese, Sanskrit, or other sources. 
@@ -41,8 +46,8 @@ To align the Tibetan-source and English-target two text files will be generated 
 
 ### 3.C.v Conjunctions “and” and “but” translated for “ནས་” “ལས་” and similar particles:
 
-### 4.C.vi Prepositions 
+### 3.C.vi Prepositions 
 
-### 4.C.vii Verses
+### 3.C.vii Verses
 
-### 4.C.viii Judgment Calls
+### 3.C.viii Judgment Calls
