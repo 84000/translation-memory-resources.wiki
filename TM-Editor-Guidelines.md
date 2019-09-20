@@ -1,9 +1,21 @@
 ## **Contents**
 1. [Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#1-instructions-for-aligning-tms-from-pre-segmented-text-files-using-intertext)
 2. [TM Standards](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
-    1. [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
-    2. [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
-    3. [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2c-editing-english-segmentation)
+    1. [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#i-general-principle)
+        1. [Placing Segment Breaks According to Conjugated Verbs](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#placing-segment-breaks-according-to-conjugated-verbs)
+        2. [Segmenting from the Perspective of the Tibetan’s Own Grammar](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#segmenting-from-the-perspective-of-the-tibetans-own-grammar)
+    2. [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#ii-pre-segmentation-performed-by-the-pybo-script)
+        1. [What the Script Will Do](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#what-the-script-will-do)
+        2. [Where to Merge (Correcting Breaks Made by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-merge-correcting-breaks-made-by-the-script)
+        3. [Where to Break (Making Addition Breaks Missed by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-break-making-addition-breaks-missed-by-the-script)
+    3. [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iii-editing-english-segmentation)
+        1. [Changing the Sentence Order in the English](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#changing-the-sentence-order-in-the-english)
+        2. [Separating Compounded English Segments](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments)
+        3. [Marking Errors](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#marking-errors)
+        4. [Words or Phrases Omitted or Added within the English Translation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#words-or-phrases-omitted-or-added-within-the-english-translation)
+        5. [Alternative Sources](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#alternative-sources)
+        6. [Punctuation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#punctuation)
+        7. [Verses](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#verses)
     4. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2d-judgment-calls)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
@@ -472,7 +484,7 @@ As the conjunctive particles that govern Tibetan clauses come attached immediate
 The formatting of lines into verses should not influence your choices for segmenting the Tibetan, nor will it be affected by the script. Therefore, you should ignore the start and end of verses and stanzas as you edit the segments, although you may very well find that they will tend to naturally match up with the clauses and segments.
 
 Note this is contrary to the older version of the TM guidelines.
-### iv Judgment Calls
+## iv Judgment Calls
 
 This concludes our guidelines for creating TMs. The purpose for making them so precise is because following a standard will optimize the TMs value and usefulness when used from CAT platforms. Having the [pybo-catscript](https://github.com/Esukhia/cat-scripts) makes it very convenient for translators to pre-segment the text in an efficient way, and then they will get the most out of the TM resources. 
 
