@@ -352,9 +352,9 @@ As described in the InterText demo, CTRL-X may be used to swap and English segme
 
 For example, consider the following two segments:
 
->བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ ། _། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ ། _། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན །_།
+>བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ ། _ ། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ ། _ ། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན ། _ །
 >
->འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར །_།
+>འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར ། _ །
 >
 >“Those of unwholesome livelihood have no fear,
 >
@@ -362,10 +362,10 @@ For example, consider the following two segments:
 
 The English must be matched to the segments as follows:
 
->བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ །_། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ །_། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན །_།<br>
+>བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ ། _ ། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ ། _ ། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན ། _ །<br>
 >Even though they are bound to circle In saṃsāra’s ocean for countless eons, Always ensnared by afflictions.
 >
->འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར །_།<br>
+>འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར ། _ །<br>
 >“Those of unwholesome livelihood have no fear,
 
 The actual order of the English segments is not important as long as they are completely contained in the Tibetan segments they are matched to.
@@ -376,10 +376,10 @@ As has been mentioned, sometimes the English translation has compounded two Tibe
 
 For example, consider the following four Tibetan segments which needs to be linked to the English passage:
 
->ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_<br>
->སྐྱེ་བ་ ཡང་ སྟོན །_<br>
->འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན །_<br>
->རྩེ་བ་ དང་ །_ དགའ་བ་ དང་ །_ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན །_། 
+>ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_ <br>
+>སྐྱེ་བ་ ཡང་ སྟོན ། _<br>
+>འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན ། _ <br>
+>རྩེ་བ་ དང་ ། _ དགའ་བ་ དང་ ། _ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན ། _ ། 
 >
 >He manifests as being in the state of parinirvāṇa, as being born, as a universal monarch, and also as someone joyful who is entertained by amusements and pleasures such as women’s laughter, play, perfume, and garlands.
 
@@ -401,9 +401,12 @@ Note that the first three segments do not require the full English passage, it i
 
 With this format, the translator will then be able to discern that the bracketed text is not actually contained in the Tibetan, but contained in another segment, and the additional text will provide further context that may prove to be useful information.
 
-Under no circumstances should you retranslate the English. In scenarios like this, you should only copy and paste the full English passage and bracket any text that is not included in the linked Tibetan. If you believe there are actual errors in the translation, please follow the guidelines in this case in the next topic below. 
+As a side note, in general you will notice that the English translation will often exchange pronouns for proper names and vice versa, state the subject when it is only implied in the Tibetan, or omit the subject when it can be implied in the English. You need not mind such scenarios, as they are common and easily understood from the context of the text. There is no need to bracket or alter the English in such cases. The technique described above is really only necessary when you need to in a sense pass through one segment to reach another in the English.
 
-### Marking Errors
+Under no circumstances should you retranslate the English. For this technique, you should only copy and paste the full English passage and bracket any text that is not included in the linked Tibetan. If you believe there are actual errors in the translation, please follow the guidelines for this case in the next topic below. 
+
+
+### Marking Errors:
 
 While editing the TM segments, you may occasionally come across seeming translation errors in the published texts. 84000 publications go through a rigorous editorial review, but occasionally there may be some blatant translation errors. Since you are closely reviewing the Tibetan-English correlation, you are in an advantaged position for noticing errors that may have slipped through into the final publication.
 
@@ -417,10 +420,12 @@ My hope is that the translations are well polished and this won't be necessary, 
 
 3) Is this a redundant phrase such as a part of speech (such as "The Blessed One said,"). That could sensibly be omitted from the English for better readability, since it can be obvious from context?
 
-If the answer to these three questions is no, then this is likely an error that should be addressed and you should please enter it into the revision sheet and a single % character should be typed into the beginning of the *English* segment. This will create a flag, that indicates there is an error to be reviewed:
+If the answer to these three questions is no, then this is likely an error that should be addressed and you should first enter it into the revision sheet, and then a single % character should be typed into the beginning of the *English* segment. This will create the flag that indicates there is an error to be reviewed:
 
->%It dispels all obscurity and darkness,<br>
+>%It dispels all obscurity and drkness,<br>
 >མུན་ནག་ ཐིབས་པོ་ ཐམས་ཅད་ ཀྱང་ རྣམ་པར་ སེལ །_
+
+“darkness” is misspelled. This can be used to flag common typos as well. Please don’t correct the typo because it will need to be corrected in the publication as well, and we need to be able to see it in order to do so.
 
 Note, that the editorial review process is slow, so it may take a while to correct the passage in the publication, but you will be making a beneficial contribution to the final publication of the Buddhavacana.
 
@@ -450,7 +455,7 @@ The Tibetan is flagged with a ! character.
 
 ### Punctuation:
 
-Include all of the English punctuation and quote marks as is. They should be fit into the segments as is sensible. 
+Include all of the English punctuation and quote marks as is. They should be fit into the segments as is sensible, and it is no problem if an opening quote mark is contained in a segment without a matching closing quote mark.
 
 ### Conjunctions “and” and “but” translated for “ནས་” “ལས་” and similar particles:
 
@@ -466,6 +471,12 @@ As the conjunctive particles that govern Tibetan clauses come attached immediate
 
 The formatting of lines into verses should not influence your choices for segmenting the Tibetan, nor will it be affected by the script. Therefore, you should ignore the start and end of verses and stanzas as you edit the segments, although you may very well find that they will tend to naturally match up with the clauses and segments.
 
+Note this is contrary to the older version of the TM guidelines.
 ### 2.D Judgment Calls
 
-[To be elaborated]
+This concludes our guidelines for creating TMs. The purpose for making them so precise is because following a standard will optimize the TMs value and usefulness when used from CAT platforms. Having the [pybo-catscript](https://github.com/Esukhia/cat-scripts) makes it very convenient for translators to pre-segment the text in an efficient way, and then they will get the most out of the TM resources. 
+
+
+Following these standards will make the TMs fairly consistent, but we also realize a degree of subjectivity is inevitable, so it is fine to use your own judgement and common sense. The TM should essentially be the fundamental unit or block that translators will use to process their work. It is good to imagine how you would reference the TMs in your own work. If you want some more samples for how to edit the segments, please see the following examples from [Toh 186, The Teaching on the Extraordinary Transformation that is the Miracle of Attaining the Buddha’s Powers in this google sheet:](https://docs.google.com/spreadsheets/d/1H08YOEVcr688-EHWs6bwWlT9mPvAU45_-IgJ8PLwG2Q/edit?usp=sharing)
+
+We would also like to hear from you if you have any feedback or suggestions for how you might standardize TMs or set up the script in your own work. If so please contact Celso at celso.wilkinson@gmail.com
