@@ -1,14 +1,14 @@
 ## **Contents**
-<ol>
-<li>1. [Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#1-instructions-for-aligning-tms-from-pre-segmented-text-files-using-intertext)</li>
-<li>2. [TM Standards](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
-<ol>
-<li>2.A [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)</li>
-<li>2.B [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)</li>
-<li>2.C [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2c-editing-english-segmentation)</li>
-<li>2.D [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2d-judgment-calls)</li>
-</li>
-</ol>
+
+1. [Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#1-instructions-for-aligning-tms-from-pre-segmented-text-files-using-intertext)
+2. [TM Standards](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
+    1. [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
+    2. [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
+    3. [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2c-editing-english-segmentation)
+    4. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2d-judgment-calls)
+
+
+
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
