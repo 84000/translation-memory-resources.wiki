@@ -104,7 +104,7 @@ We will continue to update the script as we go, but generally the script will id
 
 > ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_
 
-### **Where to Merge (Correcting Breaks Made by the Script)**
+### **Where to Merge (Correcting Breaks Made by the Script):**
 
 Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each conjugated verb to see whether that break makes sense. You should use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan. 
 
@@ -131,7 +131,7 @@ Also the ནས་ may indicate a stronger correlation between the preceding and
 > སེམས་ སྡུག་ ནས་* བུ་ ངུས །<br>
 > Having become unhappy, the boy cried.
 
-> བླ་མ་ དྲན་ ནས་ ཁོང་ བཤུམས །<br>
+> བླ་མ་ དྲན་ ནས་* ཁོང་ བཤུམས །<br>
 > Remembering her guru, she wept.
 
 > ལྷ འི་ བུ་ དག་ གང་ སེམས་ཅན་ ལ་ལ ས་ སངས་རྒྱས་ བཅོམ་ལྡན་འདས་ མྱ་ངན་ ལས་ འདས་ ནས་* ལོ་ བརྒྱ་ སྟོང་ ངམ །_ བསྐལ་པ་ བྱེ་བ་ ལོན་ ཡང་<br>
@@ -143,7 +143,10 @@ In all these cases there will certainly be some gray areas. You should use your 
 
 Usually the ལྷག་བཅས་ particle will precede a summary, reiteration or elaboration of the preceding clause or sentence. It is usually suitable to break here, and so that is why the script has been set up to break on clauses followed by a ལྷག་བཅས་, but again, use your own judgement for determining cases when the two segments should be merged:
 
-[Need to add an example of this. I currently don’t have one.]
+>དེ་འོད་དེས་རེག་སྟེ་*བསྐུལ་ནས།
+>The light touched and inspired him
+
+Here for example the two verbs “” and “” share the direct object and agent. They are also two short actions that are sensibly part of the same complete thought.
 
 **After a ན་ Particle:**
 
@@ -185,14 +188,14 @@ These two clauses need to be joined because the clause before the ན་ is the 
 > They will understand the Dharma taught by me, and
 Here the action of the first verb “བསྟན་ ” is the object of the verb “ཤེས་” in the second clause, so these two clauses should be kept merged into a single segment.
 
-Sometimes the conditional statement maybe so brief that it should be included in the following clause if it intuitively seems part of the same complete thought.  For example: 
+Sometimes the conditional statement may be so brief that it should be included in the following clause if it intuitively seems part of the same complete thought.  For example: 
 
 > དེ་ དག་ བྱས་ ན་* མྱ་ ངན་ མེད །<br>
 > Then later you will have no regrets.
 
 Cases like these should be determined according to your own judgement. It is good to ask yourself whether the segment is a useful piece of information. Exceedingly short TMs of just a few syllables such as “དེ་ དག་ བྱས་ ན་ = Then later” certainly will not provide a translator with any useful information when it is recalled and need to be given more context to be a useful TM.
 
-**Short Series of Actions**
+**Short Series of Actions:**
 
 Often a series of short actions defined by conjugated verbs will be defaultly broken by the script. These should be joined, especially if they are the subject or object of another verb in another clause:
 
@@ -201,13 +204,13 @@ Often a series of short actions defined by conjugated verbs will be defaultly br
 
 The three verbs at the end of this segment are follow ups to the verb “ཚིམ་པ ར་ བྱས །”, they should be merged, especially since they all share the same object, “འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་” stated in the first clause.
 
-**Breaks Before Final Particle:**
+**Breaks Before a Secondary Final Particle:**
 
 Sometimes the script will miss a secondary particle, usually ཡང་ or ཀྱང་ that govern the final verb of a clause, in such cases they will need to be merged and split after the final particle:
 
-> ང་ རྒྱལ་ རྒྱགས་ དང་ བརླང་ བ་ སྤངས་ ནས་*ཀྱང་ །_།$<br>
-Here the script made a break at the “*”, but it needed to be merged and then the break applied after the ཡང་ (shown here with the “$” symbol)
+> ང་ རྒྱལ་ རྒྱགས་ དང་ བརླང་ བ་ སྤངས་ ནས་ * ཀྱང་ །_།$<br>
 
+Here the script made a break at the “ * ”, but it needed to be merged and then the break applied after the ཡང་ (shown here with the “$” symbol)
 
 **Final རྫོགས་ཚིག་, or Completion particles (-འོ།, མོ།, སོ༏, etc...):**
 
