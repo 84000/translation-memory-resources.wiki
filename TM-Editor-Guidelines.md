@@ -20,7 +20,6 @@ Once you have become familiar with the interface, please read through and use th
 
 One “segment” of the text constitutes what can be understood as one complete thought. A segment should include at least one primary clause with a subject (which may be stated or just implied), a verb, and any grammatical adjuncts connected with that verb (objects, prepositions, participles, dependent clauses, etc.). A segment may necessarily contain multiple clauses if those clauses are dependent upon another main clause to be understood in terms of meaning. The segment should thus be the smallest unit of meaning that in principle can be translated into another language as a complete thought without relying on the inclusion of any of the text that precedes or follows it:
 
-
 >བྲམ་ཟེའི་ ཁྱེའུ་ ཉེ་ རྒྱལ་ དབེན་པ་ ལ་ དགའ་ བས་ གནས་ མལ་ དགོན་པར་ སོང་ སྟེ །<br>
 >As the young brahmin Upatiṣya enjoyed solitude, he had gone to live in the forest,
 
@@ -35,28 +34,27 @@ I avoid calling these segments “independent clauses” because the presence of
 
 Here are a few examples of completed segments created using the methodology of these guidelines:
 
-```
-དེ་ནས་ བྱང་ཆུབ་ སེམས་དཔའ་ འཕགས་པ་ སྤྱན་རས་ གཟིགས་ དབང་ཕྱུག་ དང་ །_ བྱང་ཆུབ་ སེམས་དཔའ་ ལག་ ན་ རྡོ་རྗེ་ ཏིང་ངེ་འཛིན་ དེ་ལས་ ལངས་ ནས་
-Then, the bodhisattvas Noble Avalokiteśvara and Vajrapāṇi emerged from their state of concentration and
- 
-བཅོམ་ལྡན་ འདས་ ག་ལ་བ་ དེར་ སོང་ སྟེ་
-went to where the Blessed One was staying.
 
-ཕྱིན་པ་ དང་ །_ ལན་ གསུམ་ དུ་ བསྐོར་བ་ བྱས་ ཏེ
-They approached, circumambulated him three times, and
-
-བཅོམ་ལྡན་འདས་ ལ་ འདི་སྐད་ ཅེས་ གསོལ་ ཏོ །_།
-said to him,
-
-བཅོམ་ལྡན་འདས་ དེ་བཞིན་ གཤེགས་པ་ རྣམས་ ཀྱི་ ཐབས་མཁས་པ་ དང་སེམས་ ཅན་ རྣམས་ ཡོངས་སུ་ སྨིན་པ ར་ བགྱི་བ་ ནི་ མང་ ངོ་ །_།
-“Blessed One, the Tathāgata’s skillful means and methods that bring beings to spiritual maturity are many.
-
-བདེ་བ ར་ གཤེགས་པ་ མང་ ངོ་ །_།
-Sugata, they are many indeed.
-
-བཅོམ་ལྡན་འདས་ དེ་བཞིན་ གཤེགས་པ འི་ གཟི་བརྗིད་ དང་ རྫུ་འཕྲུལ་ གྱི་ མཐུ ས་ བྱང་ཆུབ་ སེམས་དཔའ་ སེམས་དཔའ་ ཆེན་པོ་ དང་ །_ ཉན་ཐོས་ ཆེན་པོ་ དང་ །_ ལྷ་ དང་ །_ ཀླུ་ དང་ །_ གནོད་སྦྱིན་ དང་ །_ དྲི་ཟ་ དང་ །_ ལྷ་མ་ ཡིན་ དང་ །_ ནམ་མཁའ་ ལྡིང་ [146b]དང་ །_ མི འམ་ ཅི་ དང་ །_ ལྟོ་འཕྱེ་ ཆེན་པོ་ དང་ །_ རྒྱལ་པོ་ དང་ །_ བློན་པོ་ དང་ །_ བྲམ་ཟེ་ དང་ །_ ཁྱིམ་བདག་ དང་ །_ དགེ་སློང་ དང་ །_ དགེ་སློང་ མ་ དང་ །_ དགེ་བསྙེན་ དང་ །_ དགེ་བསྙེན་མ་ རྣམས་ མང་ དུ་ འདུས་ སོ །_།
-Blessed One, the bodhisattva mahāsattvas, the great śrāvakas, gods, nāgas, yakṣas, gandharvas, asuras, garuḍas, [146.b] kinnaras, mahoragas, kings, ministers, brahmins, householders, monks, nuns, and male and female lay vow holders have gathered here in great numbers through the strength of the Tathāgata’s majesty and supernatural powers.”
-```
+>དེ་ནས་ བྱང་ཆུབ་ སེམས་དཔའ་ འཕགས་པ་ སྤྱན་རས་ གཟིགས་ དབང་ཕྱུག་ དང་ །_ བྱང་ཆུབ་ སེམས་དཔའ་ ལག་ ན་ རྡོ་རྗེ་ ཏིང་ངེ་འཛིན་ དེ་ལས་ ལངས་ ནས་<br>
+>Then, the bodhisattvas Noble Avalokiteśvara and Vajrapāṇi emerged from their state of concentration and
+> 
+>བཅོམ་ལྡན་ འདས་ ག་ལ་བ་ དེར་ སོང་ སྟེ་<br>
+>went to where the Blessed One was staying.
+>
+>ཕྱིན་པ་ དང་ །_ ལན་ གསུམ་ དུ་ བསྐོར་བ་ བྱས་ ཏེ<br>
+>They approached, circumambulated him three times, and
+>
+>བཅོམ་ལྡན་འདས་ ལ་ འདི་སྐད་ ཅེས་ གསོལ་ ཏོ །_།<br>
+>said to him,
+>
+>བཅོམ་ལྡན་འདས་ དེ་བཞིན་ གཤེགས་པ་ རྣམས་ ཀྱི་ ཐབས་མཁས་པ་ དང་སེམས་ ཅན་ རྣམས་ ཡོངས་སུ་ སྨིན་པ ར་ བགྱི་བ་ ནི་ མང་ ངོ་ །_།<br>
+>“Blessed One, the Tathāgata’s skillful means and methods that bring beings to spiritual maturity are many.
+>
+>བདེ་བ ར་ གཤེགས་པ་ མང་ ངོ་ །_།<br>
+>Sugata, they are many indeed.
+>
+>བཅོམ་ལྡན་འདས་ དེ་བཞིན་ གཤེགས་པ འི་ གཟི་བརྗིད་ དང་ རྫུ་འཕྲུལ་ གྱི་ མཐུ ས་ བྱང་ཆུབ་ སེམས་དཔའ་ སེམས་དཔའ་ ཆེན་པོ་ དང་ །_ ཉན་ཐོས་ ཆེན་པོ་ དང་ །_ ལྷ་ དང་ །_ ཀླུ་ དང་ །_ གནོད་སྦྱིན་ དང་ །_ དྲི་ཟ་ དང་ །_ ལྷ་མ་ ཡིན་ དང་ །_ ནམ་མཁའ་ ལྡིང་ [146b]དང་ །_ མི འམ་ ཅི་ དང་ །_ ལྟོ་འཕྱེ་ ཆེན་པོ་ དང་ །_ རྒྱལ་པོ་ དང་ །_ བློན་པོ་ དང་ །_ བྲམ་ཟེ་ དང་ །_ ཁྱིམ་བདག་ དང་ །_ དགེ་སློང་ དང་ །_ དགེ་སློང་ མ་ དང་ །_ དགེ་བསྙེན་ དང་ །_ དགེ་བསྙེན་མ་ རྣམས་ མང་ དུ་ འདུས་ སོ །_།<br>
+>Blessed One, the bodhisattva mahāsattvas, the great śrāvakas, gods, nāgas, yakṣas, gandharvas, asuras, garuḍas, [146.b] kinnaras, mahoragas, kings, ministers, brahmins, householders, monks, nuns, and male and female lay vow holders have gathered here in great numbers through the strength of the Tathāgata’s majesty and supernatural powers.”
 
 Note that the final conjugated verb is always followed by any particle that immediately follows it. Also, if the segment ends on a double *shad*, the break should always occur after the second and final *shad*, as seen in the examples above. This follows the Tibetan rules of grammar, and we should never see a *shad* occuring at the beginning of a segment. 
 
@@ -119,20 +117,20 @@ The script identified ལྟ་ as the verb, “to look,” but it is actually t
 
 Usually when the ablative particle ལས་/ནས་ is placed after a conjugated verb, it will be a simple conjunction indicating a sequential clause following it and be translated into English as “and then” or just “and”. Therefore, we can usually break each of these clauses as independent segments. However, sometimes the ནས་ may signify that the actions of the two clauses it joins are simultaneous, which will typically be correlated in the English with a translation like “while”:
 
-> རྟ་པས་ རྟ་ བཞོན་ ནས་* མེ་ མདའ་ རྒྱབ་ སོང་།
+> རྟ་པས་ རྟ་ བཞོན་ ནས་* མེ་ མདའ་ རྒྱབ་ སོང་།<br>
 > The horseman fired the gun while riding on the horse. 
 
 - Incorrect break after conjugated verb བཞོན་ ནས་
 
 Also the ནས་ may indicate a stronger correlation between the preceding and following clauses. For instance the prior clause that may indicate the reason or place of the following one, or for some other reason the prior clause may be a necessary adjunct of the following one. Consider the following segments. The asterisk indicates where the script has made a break:
 
-> སེམས་ སྡུག་ ནས་* བུ་ ངུས །
+> སེམས་ སྡུག་ ནས་* བུ་ ངུས །<br>
 > Having become unhappy, the boy cried.
 
-> བླ་མ་ དྲན་ ནས་ ཁོང་ བཤུམས །
+> བླ་མ་ དྲན་ ནས་ ཁོང་ བཤུམས །<br>
 > Remembering her guru, she wept.
 
-> ལྷ འི་ བུ་ དག་ གང་ སེམས་ཅན་ ལ་ལ ས་ སངས་རྒྱས་ བཅོམ་ལྡན་འདས་ མྱ་ངན་ ལས་ འདས་ ནས་* ལོ་ བརྒྱ་ སྟོང་ ངམ །_ བསྐལ་པ་ བྱེ་བ་ ལོན་ ཡང་
+> ལྷ འི་ བུ་ དག་ གང་ སེམས་ཅན་ ལ་ལ ས་ སངས་རྒྱས་ བཅོམ་ལྡན་འདས་ མྱ་ངན་ ལས་ འདས་ ནས་* ལོ་ བརྒྱ་ སྟོང་ ངམ །_ བསྐལ་པ་ བྱེ་བ་ ལོན་ ཡང་<br>
 > Gods, even though one thousand years, an eon, or even ten million eons may have elapsed since the Bhagavān Buddha entered parinirvāṇa,
 
 In all these cases there will certainly be some gray areas. You should use your own common sense judgment for determining when the prior clause can be understood standing on its own, or needs to be merged as an adjunct to the following one.
@@ -147,45 +145,45 @@ Usually the ལྷག་བཅས་ particle will precede a summary, reiteratio
 
 Although the script will break after a ན་ case particle following a conjugated verb, this is one scenario that needs to be confirmed with some careful discernment. Usually the ན་ marks a conditional or temporal clause, “when...” or “if...” so technically this prior clause is an adjunct that describes the condition, time, or cause of the following clause, however, we are suggesting a break be placed here because in most cases the conditional or temporal clause can in fact stand on its own, and doesn’t require the main clause to be understood. Again, here you should read the clause to yourself and use your common sense to judge whether or not the break should be there. Here are some examples of acceptable breaks performed by the script after ན་ particles:
 
-> རྒྱལ་བའི་ ཆོས་ རྣམས་ སྨོན་པར་ བྱེད་པའི་ མདོ་སྡེ་ འདི །_། གཞན་ ལ་ ཡུད་ ཙམ་ གཅིག་ ཅིག་ སྟོན་པར་ བྱེད་ གྱུར་ ན།
+> རྒྱལ་བའི་ ཆོས་ རྣམས་ སྨོན་པར་ བྱེད་པའི་ མདོ་སྡེ་ འདི །_། གཞན་ ལ་ ཡུད་ ཙམ་ གཅིག་ ཅིག་ སྟོན་པར་ བྱེད་ གྱུར་ ན།<br>
 > “Yet if for just a brief moment, Another teaches others this sūtra, That points to the Dharma of the victorious ones,
 > 
-> དེ་ ནི་ དེ་ བས་ བསོད་ནམས་ འབྲས་བུ་ ཁྱད་ པར་ འཕགས །
+> དེ་ ནི་ དེ་ བས་ བསོད་ནམས་ འབྲས་བུ་ ཁྱད་ པར་ འཕགས །<br>
 > The fruit of his merit will exceed the former.
 
-> གལ་ཏེ་ ཆར་ འབེབས་པར་ མི་ བྱེད་ ན ། 
+> གལ་ཏེ་ ཆར་ འབེབས་པར་ མི་ བྱེད་ ན ། <br>
 > However, if the nāgas do not send rain,
 >
-> མཛེས་ ཐེབས་པར་ འགྱུར་ རོ །
+> མཛེས་ ཐེབས་པར་ འགྱུར་ རོ །<br>
 > leprosy will break out.
 
-> བཅོམ་ལྡན་འདས་ ཡུལ་ སྤོང་ བྱེད་ ན །
+> བཅོམ་ལྡན་འདས་ ཡུལ་ སྤོང་ བྱེད་ ན །<br>
 > As the Bhagavān was wandering in the land of Vṛji,
 >
-> ལྗོངས་ རྒྱུ་ ཞིང་ གཤེགས་པ་ དང་ ། གྲོང་ སྤྱིལ་བུ་ཅན་ དུ་ བྱོན་ ཏེ །
+> ལྗོངས་ རྒྱུ་ ཞིང་ གཤེགས་པ་ དང་ ། གྲོང་ སྤྱིལ་བུ་ཅན་ དུ་ བྱོན་ ཏེ །<br>
 > he arrived at the village of Kuṭigrāmaka and
 
 These pairs segments can clearly be understood on their own. It is also fine, as in the final segment above, for the subject to be only implied it the second clause, since this is common to most Tibetan clauses and isn’t necessary to understand the action of the clause. 
 
 However, in other cases, the two clauses will be more dependently linked and they should be merged together:
 
-> གྲུབ་ པར་ གྱུར་ ན །* སངས་རྒྱས་ ཉིད་ ཀྱང་ སྟེར་བར་ བྱེད་ དོ །
+> གྲུབ་ པར་ གྱུར་ ན །* སངས་རྒྱས་ ཉིད་ ཀྱང་ སྟེར་བར་ བྱེད་ དོ །<br>
 > Being accomplished, she can grant even the state of awakening.
 
 Here the first clause “གྲུབ་ པར་ གྱུར་ ན །” is not just a condition for the following clause, but there is a sense that it is instrumental in the action of “སྟེར་བར་ བྱེད་”, it is the means through which the granting is done. Therefore, the first clause needs to be included with the second one because it describes and modifies how that second action is done. This particular segment is somewhat of a gray area however, and this call should be made according to the editor’s own judgement and with the full context of the passages that precede and follow. 
 
-> ཡབ་ ཡུམ་ བདག་ ཅག་ བཏང་ ན་* ལེགས་ ཏེ་
+> ཡབ་ ཡུམ་ བདག་ ཅག་ བཏང་ ན་* ལེགས་ ཏེ་<br>
 > Father, Mother, it is excellent that you let us go.
 
 These two clauses need to be joined because the clause before the ན་ is the subject of the implied linking verb in the second clause coming after the ན་. 
 
-> དེ་དག་ ངས་ ཆོས་ བསྟན་ ན་* ཤེས་ པར་ འགྱུར་ ནས །
+> དེ་དག་ ངས་ ཆོས་ བསྟན་ ན་* ཤེས་ པར་ འགྱུར་ ནས །<br>
 > They will understand the Dharma taught by me, and
 Here the action of the first verb “བསྟན་ ” is the object of the verb “ཤེས་” in the second clause, so these two clauses should be kept merged into a single segment.
 
 Sometimes the conditional statement maybe so brief that it should be included in the following clause if it intuitively seems part of the same complete thought.  For example: 
 
-> དེ་ དག་ བྱས་ ན་* མྱ་ ངན་ མེད །
+> དེ་ དག་ བྱས་ ན་* མྱ་ ངན་ མེད །<br>
 > Then later you will have no regrets.
 
 Cases like these should be determined according to your own judgement. It is good to ask yourself whether the segment is a useful piece of information. Exceedingly short TMs of just a few syllables such as “དེ་ དག་ བྱས་ ན་ = Then later” certainly will not provide a translator with any useful information when it is recalled and need to be given more context to be a useful TM.
@@ -194,7 +192,7 @@ Cases like these should be determined according to your own judgement. It is goo
 
 Often a series of short actions defined by conjugated verbs will be defaultly broken by the script. These should be joined, especially if they are the subject or object of another verb in another clause:
 
-> འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་ ཆོས་ དང་ ལྡན་པ འི་ གཏམ་ གྱིས་ ཚིམ་པ ར་ བྱས །_ *བསྐུལ །_ *གཟེངས་བསྟོད །_ ཡང་དག་ པར་ དགའ་བ ར་ བྱས་ ཏེ །_
+> འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་ ཆོས་ དང་ ལྡན་པ འི་ གཏམ་ གྱིས་ ཚིམ་པ ར་ བྱས །_ *བསྐུལ །_ *གཟེངས་བསྟོད །_ ཡང་དག་ པར་ དགའ་བ ར་ བྱས་ ཏེ །_<br>
 > he pleased his surrounding retinue with a teaching on Dharma, and encouraged, uplifted, and complimented them.
 
 The three verbs at the end of this segment are follow ups to the verb “ཚིམ་པ ར་ བྱས །”, they should be merged, especially since they all share the same object, “འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་” stated in the first clause.
@@ -203,7 +201,7 @@ The three verbs at the end of this segment are follow ups to the verb “ཚི�
 
 Sometimes the script will miss a secondary particle, usually ཡང་ or ཀྱང་ that govern the final verb of a clause, in such cases they will need to be merged and split after the final particle:
 
-> ང་ རྒྱལ་ རྒྱགས་ དང་ བརླང་ བ་ སྤངས་ ནས་*ཀྱང་ །_།$
+> ང་ རྒྱལ་ རྒྱགས་ དང་ བརླང་ བ་ སྤངས་ ནས་*ཀྱང་ །_།$<br>
 Here the script made a break at the “*”, but it needed to be merged and then the break applied after the ཡང་ (shown here with the “$” symbol)
 
 
@@ -211,7 +209,7 @@ Here the script made a break at the “*”, but it needed to be merged and then
 
 Since the completion particle is a full stop, then this is the one case where we are 99.9% sure that a segment would end here. However, there are cases where you will want to change or readjust the breaks made by the script, for example:
 
-> དེ་དག་ ནི་ ཆོས་ མ་ བསྟན་ ན་ ནི་ ཤེས་ པར་ མི་ འགྱུར་ རོ་* སྙམ་ མོ།
+> དེ་དག་ ནི་ ཆོས་ མ་ བསྟན་ ན་ ནི་ ཤེས་ པར་ མི་ འགྱུར་ རོ་* སྙམ་ མོ།<br>
 > He thought, “but they will not understand the Dharma if I do not teach it.”
 
 “སྙམ་ མོ། / He thought,” is too short to be a useful TM, so the break after the first completion particle should be removed. However, if a verb or thought or speech is longer than just two syllables and contains adjoining subjects, adverbs, etc. then it should be more likely be set apart as it’s own segment.
@@ -224,7 +222,7 @@ In addition to correcting unwanted breaks made by the script, you should add add
 
 Again, the script will miss some conjugated verbs, usually because they were mis-identified as nouns or particles. For instance, currently the script will miss the imperative verb form “གྱིས་” of the verb “བགྱིད་”, (“to do, perform”) because it will consider it to be the instrumental case particle. We haven’t adjusted the script to account for this because the instrumental particle is more common.
 
-> མི་མཆོག་ ལ་ ནི་ མྱུར་ དུ་ བལྟ་བ ར་ གྱིས །_།$
+> མི་མཆོག་ ལ་ ནི་ མྱུར་ དུ་ བལྟ་བ ར་ གྱིས །_།$<br>
 > Quickly, behold the supreme person!
 
 The break, (shown here as a “$”)need to be added manually. 
@@ -237,30 +235,30 @@ The script does not break after a conjugated verb followed by a case particle ot
 
 This will happen frequently with the relational particle (ཀྱི་/སྐྱི་/གི་/-འི་/ཡི་) and 2nd/4th/7th case particle (ལ་/སུ་/ན་/-ར་/སུ་/དུ་/རུ་/ཏུ་), and sometimes, though less frequently with the instrumental (ཀྱིས་/གྱིས་/གིས་/-ས་/ཡིས་). For example:
 
-> ཏིང་འཛིན་ ཞི་བ་ བསྒོམ་པ་ ཐོབ་ འགྱུར་ གྱི །_།$
+> ཏིང་འཛིན་ ཞི་བ་ བསྒོམ་པ་ ཐོབ་ འགྱུར་ གྱི །_།$<br>
 > You will attain the state of concentration, the cultivation of peace, and
 
-> སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་$ 
+> སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་$<br>
 >The essence of mind is empty, but
 >
-> སེམས་ ཀྱི་ རང་བཞིན་ གསལ་ ཡིན །
+> སེམས་ ཀྱི་ རང་བཞིན་ གསལ་ ཡིན །<br>
 > The nature of mind is luminous. 
 
-> བདག་ རྟག་པ་ མེད་པ་ ཡིན་ གྱིས་$
+> བདག་ རྟག་པ་ མེད་པ་ ཡིན་ གྱིས་$<br>
 > A permanent self is non-existent but
 >
-> བདག་ཉིད་དེ་ སེམས་ འཁུལ་བར་ སྣང་།
+> བདག་ཉིད་དེ་ སེམས་ འཁུལ་བར་ སྣང་།<br>
 > That very self appears to mistaken mind
 
 For other non-case particles breaks may similarly be applied, but in each case be sure that what precedes and follows the break can stand on its own. There should be no adverbs or modifiers distributing between both clauses, nor should the preceding clause be the object/subject of the following one or vice versa. Some examples:
 
-> བཅོམ་ལྡན་འདས་ ཆུ་བོ་ ཆེན་པོ་ ཀླུང་ ནཻ་ རཉྫ་ ནཱའི་ འགྲམ་ ལ་ གཤེགས་ དང་
+> བཅོམ་ལྡན་འདས་ ཆུ་བོ་ ཆེན་པོ་ ཀླུང་ ནཻ་ རཉྫ་ ནཱའི་ འགྲམ་ ལ་ གཤེགས་ དང་<br>
 > The Blessed One went to the banks of the great Nairañjanā River, and
 >
-> དེར་རྒྱལ་པོ་ དང་ །_ བློན་པོ་ དང་ །_ བྲམ་ཟེ་ དང་ །_ ཁྱིམ་བདག་ ཐམས་ཅད་ ལ་ ཆོས་ བསྟེན་ ནོ །
+> དེར་རྒྱལ་པོ་ དང་ །_ བློན་པོ་ དང་ །_ བྲམ་ཟེ་ དང་ །_ ཁྱིམ་བདག་ ཐམས་ཅད་ ལ་ ཆོས་ བསྟེན་ ནོ །<br>
 > There he taught the dharma to kings, ministers, brahmins, and householders.
 
->ལྷ འི་ བུ་ དག་ གང་ སེམས་ཅན་ ལ་ལ ས་ སངས་རྒྱས་ བཅོམ་ལྡན་འདས་ མྱ་ངན་ ལས་ འདས་ ནས་* ལོ་ བརྒྱ་ སྟོང་ ངམ །_ བསྐལ་པ་ བྱེ་བ་ ལོན་ ཡང་$
+>ལྷ འི་ བུ་ དག་ གང་ སེམས་ཅན་ ལ་ལ ས་ སངས་རྒྱས་ བཅོམ་ལྡན་འདས་ མྱ་ངན་ ལས་ འདས་ ནས་* ལོ་ བརྒྱ་ སྟོང་ ངམ །_ བསྐལ་པ་ བྱེ་བ་ ལོན་ ཡང་$<br>
 >Gods, even though one thousand years, an eon, or even ten million eons may have elapsed since the Bhagavān Buddha entered parinirvāṇa,
 
 Note, here the segment before “འདས་ ནས་” was merged because the following verb “ལོན་” modifies it by indicating its location in time (thus the English translation “since”). Although this is a judgement call that could almost go either way. 
@@ -275,39 +273,39 @@ Usually verbs of speech such as “བཅོམ་ལྡན་འདས་ཀྱ
 
 Therefore these statements of thinking or speech should be sectioned off into their own segments:
 
->འདི་ལྟ་ སྟེ །_ བཅོམ་ལྡན་ ཀྱིས་ བཀའ་ སྩལ་པ །
+>འདི་ལྟ་ སྟེ །_ བཅོམ་ལྡན་ ཀྱིས་ བཀའ་ སྩལ་པ །<br>
 >For the Buddha has declared,
 
->དེ་ ནས་ འཇམ་དཔལ་ གཞོན་ནུར་ གྱུར་ པས་ ལིད་ཙ་བཱི་ དྲི་ མ་ མེད་པར་ གྲགས་པ་ ལ་ སྨྲས་པ །
+>དེ་ ནས་ འཇམ་དཔལ་ གཞོན་ནུར་ གྱུར་ པས་ ལིད་ཙ་བཱི་ དྲི་ མ་ མེད་པར་ གྲགས་པ་ ལ་ སྨྲས་པ །<br>
 >Thereupon, Mañjuśrī, the crown prince, addressed the Licchavi Vimalakīrti,
 
 If the statement is entirely omitted in the English, then leave that segment with blank English:
 
->འཇམ་དཔལ་ གྱིས་སྨྲས་པ །
+>འཇམ་དཔལ་ གྱིས་སྨྲས་པ །<br>
 >
 
 There are of course be exceptions to this rule: if a modifier is inserted in the middle of the speech; if clause of speech is exceedingly short; or there is some other unexpected but sensible reason, then the verb should be included with the quoted speech:
 
-> བདག་ ནི་ དེར་ འགྲོའོ་ སྙམ་ མོ །
+> བདག་ ནི་ དེར་ འགྲོའོ་ སྙམ་ མོ །<br>
 > he thinks, ‘I shall go there.’
 
-> ཚིག་ ཏུ་ སྨྲས་ པས་ འདི་ ང་ ཡི་ དཔང་ ཡིན་ ཏེ །
+> ཚིག་ ཏུ་ སྨྲས་ པས་ འདི་ ང་ ཡི་ དཔང་ ཡིན་ ཏེ །<br>
 > And said, “This earth is my witness.
 
-> ཤེས་ལྡན་ དག་ ཨེ་མ་འདི་ དམག་ མང་པོ་ དང་ ལྡན་ནོ་ ཞེས་ སྨྲས་པས།
+> ཤེས་ལྡན་ དག་ ཨེ་མ་འདི་ དམག་ མང་པོ་ དང་ ལྡན་ནོ་ ཞེས་ སྨྲས་པས།<br>
 > He said, “Gentlemen! It is awesome to behold!”
 
 **Long Descriptive Passages Using Nominalized Verbs**
  
 There are sometimes long passages of text containing a continuous chain of nominalized verbs giving a description of some place or object. If these passages are particularly long (running for 40+ syllables), then it should be examined to see if parts of the passage can be separated according to clear themes. For example:
 
->ས་གཞི་ ལག་མཐིལ་ ལྟར་ མཉམ་ ལ །_ ལྷ འི་ ཡིད་ དུ་ འོང་བ་ ཁ་དོག་ དང་ ལྡན་པ །_ དྲི་ དང་ ལྡན་པ །_
+>ས་གཞི་ ལག་མཐིལ་ ལྟར་ མཉམ་ ལ །_ ལྷ འི་ ཡིད་ དུ་ འོང་བ་ ཁ་དོག་ དང་ ལྡན་པ །_ དྲི་ དང་ ལྡན་པ །_<br>
 >The ground became as smooth as the palm of a hand, divinely pleasing to the mind, colorful, and fragrant.
 >
->ལྷ འི་ མེ་ཏོག་ གི་ ཤིང་ དང་ །_ འབྲས་བུ འི་ ཤིང་ དང་ །_ སྤོས་ ཀྱི་ ཤིང་ དང་ །_ རིན་པོ་ཆེ འི་ ཤིང་ དང་ །_ དཔག་བསམ་ གྱི་ ཤིང་ དང་ །_ གོས་ ཀྱི་ ཤིང་ རྣམས་ ཀྱིས་ མཛེས་པ ར་ བྱས་པ །_
+>ལྷ འི་ མེ་ཏོག་ གི་ ཤིང་ དང་ །_ འབྲས་བུ འི་ ཤིང་ དང་ །_ སྤོས་ ཀྱི་ ཤིང་ དང་ །_ རིན་པོ་ཆེ འི་ ཤིང་ དང་ །_ དཔག་བསམ་ གྱི་ ཤིང་ དང་ །_ གོས་ ཀྱི་ ཤིང་ རྣམས་ ཀྱིས་ མཛེས་པ ར་ བྱས་པ །_<br>
 >It was ornamented with heavenly flower trees, fruit trees, fragrant trees, jewel trees, wish-fulfilling trees, and trees bearing garments.
 >
->ལྷ འི་ སེང་གེ འི་ ཁྲི་ དང་ ལྡན་པ །_ རིན་པོ་ཆེ་ དང་ །_ དར་ དང་ །_ མེ་ཏོག་ གི་ ཆུན་པོ་ རབ་ ཏུ་ དཔྱངས་པ །_ ལྷ འི་ དྲིལ་བུ འི་ སྒྲ ས་ བརྒྱན་པ ར་ གྱུར་ ཏེ
+>ལྷ འི་ སེང་གེ འི་ ཁྲི་ དང་ ལྡན་པ །_ རིན་པོ་ཆེ་ དང་ །_ དར་ དང་ །_ མེ་ཏོག་ གི་ ཆུན་པོ་ རབ་ ཏུ་ དཔྱངས་པ །_ ལྷ འི་ དྲིལ་བུ འི་ སྒྲ ས་ བརྒྱན་པ ར་ གྱུར་ ཏེ<br>
 >It supported heavenly lion thrones with hanging garlands of jewels, cloth, and flowers, and was suffused with the sound of divine bells.
 
 This long descriptive passage can be separated into three themes “ground,” “trees,” “throne.” Although it can be debated whether the first two should go together. There should be a clearly distinguished theme for each segment that sensibly makes up a complete thought. If you have any doubts, it is better to leave it as a larger segment.
@@ -352,14 +350,15 @@ For example, consider the following two segments:
 >འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར །_།
 >
 >“Those of unwholesome livelihood have no fear,
+>
 >Even though they are bound to circle In saṃsāra’s ocean for countless eons, Always ensnared by afflictions.
 
 The English must be matched to the segments as follows:
 
->བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ །_། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ །_། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན །_།
+>བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ །_། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ །_། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན །_།<br>
 >Even though they are bound to circle In saṃsāra’s ocean for countless eons, Always ensnared by afflictions.
 >
->འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར །_།
+>འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར །_།<br>
 >“Those of unwholesome livelihood have no fear,
 
 The actual order of the English segments is not important as long as they are completely contained in the Tibetan segments they are matched to.
@@ -370,25 +369,25 @@ As has been mentioned, sometimes the English translation has compounded two Tibe
 
 For example, consider the following four Tibetan segments which needs to be linked to the English passage:
 
->ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_
->སྐྱེ་བ་ ཡང་ སྟོན །_
->འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན །_
+>ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_<br>
+>སྐྱེ་བ་ ཡང་ སྟོན །_<br>
+>འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན །_<br>
 >རྩེ་བ་ དང་ །_ དགའ་བ་ དང་ །_ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན །_། 
 >
 >He manifests as being in the state of parinirvāṇa, as being born, as a universal monarch, and also as someone joyful who is entertained by amusements and pleasures such as women’s laughter, play, perfume, and garlands.
 
 Since each of these Tibetan segments is a complete clause with the final conjugated verb “སྟོན་”, The English should be reduplicated and bracketed when matched to each Tibetan segment in the following manner:
 
->ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_
+>ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_<br>
 >He manifests as being in the state of parinirvāṇa,
 >
->སྐྱེ་བ་ ཡང་ སྟོན །_
+>སྐྱེ་བ་ ཡང་ སྟོན །_<br>
 >He manifests [as being in the state of parinirvāṇa,] as being born,
 >
->འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན །_
+>འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན །_<br>
 >He manifests [as being in the state of parinirvāṇa, as being born,] as a universal monarch,
 >
->རྩེ་བ་ དང་ །_ དགའ་བ་ དང་ །_ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན །_། 
+>རྩེ་བ་ དང་ །_ དགའ་བ་ དང་ །_ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན །_། <br>
 >He manifests [as being in the state of parinirvāṇa, as being born, as a universal monarch, and also] as someone joyful who is entertained by amusements and pleasures such as women’s laughter, play, perfume, and garlands.
 
 Note that the first three segments do not require the full English passage, it is sufficient to simply end the English passage when all the Tibetan words have been matched, however the last segment requires the full passage in order to state the verb “manifests”, “སྟོན་” as it is stated in the Tibetan. 
@@ -413,7 +412,7 @@ My hope is that the translations are well polished and this won't be necessary, 
 
 If the answer to these three questions is no, then this is likely an error that should be addressed and you should please enter it into the revision sheet and a single % character should be typed into the beginning of the *English* segment. This will create a flag, that indicates there is an error to be reviewed:
 
->%It dispels all obscurity and darkness,
+>%It dispels all obscurity and darkness,<br>
 >མུན་ནག་ ཐིབས་པོ་ ཐམས་ཅད་ ཀྱང་ རྣམ་པར་ སེལ །_
 
 Note, that the editorial review process is slow, so it may take a while to correct the passage in the publication, but you will be making a beneficial contribution to the final publication of the Buddhavacana.
@@ -424,7 +423,7 @@ TM editors will be provided a link to the spreadsheet.
 
 We would like to keep a comprehensive and complete bitext of the translation in our record. Therefore all the text for both the Tibetan and English need to be complete in the .tmx file. As mentioned before, for phrases that are omitted in the English, it is permissible to leave empty entries in the Tibetan or English, e.g.:
 
->འཇམ་དཔལ་ གྱིས་སྨྲས་པ །
+>འཇམ་དཔལ་ གྱིས་སྨྲས་པ །<br>
 >
 
 Presumably the English translator left out “Mañjuśrī said,” because they deemed it redundant or unnecessary in the English reading.
@@ -435,7 +434,7 @@ Generally added phrases or elaborations found in the English should be included 
 
 Sometimes there will be a sentence or phrase where the translator has used a different source then the Tibetan such as the Sanskrit, Chinese, or a Kangyur edition different from the Derge. Such instances should be declared in the translators introduction and notes. Please use the endnote references “#” to check for any alternate sources in the reading room, and if you find an alternative source add a ! character to the beginning of the *Tibetan* segment, and it will be reviewed when finalizing the text. Even though the TM will be matched to the Derge eKangyur, it may in fact still be a useful TM, however it definitely needs to be flagged if it is translated from an alternate source. Please match the segment as best you can, it is fine if all the words don’t match as long as it is flagged. For example:
 
->!བག་མེད་པ་ ཡི་ དབང་ དུ་མ་ འགྲོ་ ཞིག _།
+>!བག་མེད་པ་ ཡི་ དབང་ དུ་མ་ འགྲོ་ ཞིག _།<br>
 >Do not fall under the power of delusion!#3
 
 Here note 3 in the Reading Room says: Translated from the Cone edition གཏི་མུག་. Derge reads “བག་མེད་པ་ ”carelessness”.
@@ -450,10 +449,10 @@ Include all of the English punctuation and quote marks as is. They should be fit
 
 As the conjunctive particles that govern Tibetan clauses come attached immediately after the final conjugated verb, and since we are segmenting from the perspective of the Tibetan grammar, when this particle is translated in English as a conjunction such as “and”, “but”, “then”, etc… This should be reflected as it is in the English, even if it seems to be hanging at the end of a clause from the perspective of the English:
 
-> ངན་འགྲོ་ ཐམས་ཅད་ ལས་ ཡོངས་སུ་ ཐར་བ ར་ མཛད་ ནས་
+> ངན་འགྲོ་ ཐམས་ཅད་ ལས་ ཡོངས་སུ་ ཐར་བ ར་ མཛད་ ནས་<br>
 > He liberated them from all the negative migrations, and
 
-> སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་
+> སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་<br>
 >The essence of mind is empty, but
 
 ### Verses
