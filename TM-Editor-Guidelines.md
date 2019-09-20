@@ -104,9 +104,9 @@ We will continue to update the script as we go, but generally the script will id
 
 > ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_
 
-### **Where to Merge (Correcting Breaks Made by the Script):**
+## **Where to Merge (Correcting Breaks Made by the Script):**
 
-Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each conjugated verb to see whether that break makes sense. You should use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan. 
+Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each conjugated verb to see whether that break makes sense. You can use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan. 
 
 **Verb or Particle Mis-identified by the Script:**
 
@@ -214,36 +214,33 @@ Here the script made a break at the “ * ”, but it needed to be merged and th
 
 **Final རྫོགས་ཚིག་, or Completion particles (-འོ།, མོ།, སོ༏, etc...):**
 
-Since the completion particle is a full stop, then this is the one case where we are 99.9% sure that a segment would end here. However, there are cases where you will want to change or readjust the breaks made by the script, for example:
+Since the completion particle is a full stop, then this is the one case where we are 98% sure that a segment would end here. However, there are still some cases where you will want to change or readjust these breaks after the completion particle made by the script, for example:
 
 > དེ་དག་ ནི་ ཆོས་ མ་ བསྟན་ ན་ ནི་ ཤེས་ པར་ མི་ འགྱུར་ རོ་* སྙམ་ མོ།<br>
 > He thought, “but they will not understand the Dharma if I do not teach it.”
 
 “སྙམ་ མོ། / He thought,” is too short to be a useful TM, so the break after the first completion particle should be removed. However, if a verb or thought or speech is longer than just two syllables and contains adjoining subjects, adverbs, etc. then it should be more likely be set apart as it’s own segment.
 
-### **Where to Break (Making Addition Breaks Missed by the Script)**
+## **Where to Break (Making Addition Breaks Missed by the Script):**
 
 In addition to correcting unwanted breaks made by the script, you should add additional breaks following the guidelines that follow:
 
-**Mis-identified Words**
+**Mis-identified Words:**
 
-Again, the script will miss some conjugated verbs, usually because they were mis-identified as nouns or particles. For instance, currently the script will miss the imperative verb form “གྱིས་” of the verb “བགྱིད་”, (“to do, perform”) because it will consider it to be the instrumental case particle. We haven’t adjusted the script to account for this because the instrumental particle is more common.
+Again, the script will miss some conjugated verbs, usually because they were mis-identified as nouns or particles. For instance, currently the script will miss the imperative verb form, གྱིས་ of the verb, བགྱིད་ (“to do, perform”) because it will consider it to be the instrumental case particle. We haven’t adjusted the script to account for this because the instrumental particle is more common.
 
 > མི་མཆོག་ ལ་ ནི་ མྱུར་ དུ་ བལྟ་བ ར་ གྱིས །_།$<br>
 > Quickly, behold the supreme person!
 
-The break, (shown here as a “$”)need to be added manually. 
+The break (shown here as a “$”) needs to be added manually. 
 
-(The “$” symbol will be used in all the following examples to show where a manually entered break should be placed.)
+(The “$” symbol will be used in all the following examples to show where a manually entered break is needed.)
 
-**Conjugated Verbs Followed by Other Case or Non-case Particles**
+**Conjugated Verbs Followed by Other Case or Non-case Particles that Are Not Segmented by The Script:**
 
 The script does not break after a conjugated verb followed by a case particle other than the ablative ནས་/ ལས་. It will be less common for a complete thought to end on such clauses, however, there will be some cases where it does, and you should inspect every conjugated verb and add the break if the preceding clause can stand on its own.
 
 This will happen frequently with the relational particle (ཀྱི་/སྐྱི་/གི་/-འི་/ཡི་) and 2nd/4th/7th case particle (ལ་/སུ་/ན་/-ར་/སུ་/དུ་/རུ་/ཏུ་), and sometimes, though less frequently with the instrumental (ཀྱིས་/གྱིས་/གིས་/-ས་/ཡིས་). For example:
-
-> ཏིང་འཛིན་ ཞི་བ་ བསྒོམ་པ་ ཐོབ་ འགྱུར་ གྱི །_།$<br>
-> You will attain the state of concentration, the cultivation of peace, and
 
 > སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་$<br>
 >The essence of mind is empty, but
@@ -256,6 +253,9 @@ This will happen frequently with the relational particle (ཀྱི་/སྐྱ
 >
 > བདག་ཉིད་དེ་ སེམས་ འཁུལ་བར་ སྣང་།<br>
 > That very self appears to mistaken mind
+
+> ཏིང་འཛིན་ ཞི་བ་ བསྒོམ་པ་ ཐོབ་ འགྱུར་ གྱི །_།$<br>
+> You will attain the state of concentration, the cultivation of peace, and
 
 For other non-case particles breaks may similarly be applied, but in each case be sure that what precedes and follows the break can stand on its own. There should be no adverbs or modifiers distributing between both clauses, nor should the preceding clause be the object/subject of the following one or vice versa. Some examples:
 
@@ -270,11 +270,11 @@ For other non-case particles breaks may similarly be applied, but in each case b
 
 Note, here the segment before “འདས་ ནས་” was merged because the following verb “ལོན་” modifies it by indicating its location in time (thus the English translation “since”). Although this is a judgement call that could almost go either way. 
 
-In general, try to apply the breaks to non-case particles less often, since these are often less clear, it’s best to avoid breaking on them if you have any doubts. But, if semantically that a break should be there, go ahead and add it. Also, if a segment is getting very long, in the 40+ syllable range, it may be good to see if there are any of these additional breaks may be applied in a valid way.
+In general, try to apply the breaks to non-case particles less often, since these scenarios are often less clear, it’s best to avoid breaking on them if you have any doubts. But, if it is sensibly clear that a break should be there, go ahead and add it. Also, if a segment is getting very long, in the 40+ syllable range, it may be good to see if there are any of these additional breaks may be applied in a valid way.
 
 In general we should not place breaks after nominalized verbs (+ -པ་/བ་/པར་ etc...). However, there may be some cases where a break after a nominalized verb makes sense. In particular consider the two following cases: 
 
-**Verbs of Quoted Speech and Thought**
+**Verbs of Quoted Speech and Thought:**
 
 Usually verbs of speech such as “བཅོམ་ལྡན་འདས་ཀྱིས་བཀའ་སྩལ་པ། The Blessed One said” or “དེས་སྨྲས་པ། They replied.” Are stated before or after quoted speech and the verb is not conjugated but nominalized (“བཀའ་སྩལ་པ།” or “སྨྲས་པ།”). In these cases we actually should break these phrases off as their own segments separated from their quoted speech. The same applies to verbs of quoted though “སྙམ་པ་”. This is because they don’t need to be included in the quoted passage to be understood; often times they are quite verbose and omitted in the English translation; and so including them in the quoted speech would make those TMs longer and less likely to trigger fuzzy matches. 
 
@@ -304,7 +304,7 @@ There are of course be exceptions to this rule: if a modifier is inserted in the
 
 **Long Descriptive Passages Using Nominalized Verbs**
  
-There are sometimes long passages of text containing a continuous chain of nominalized verbs giving a description of some place or object. If these passages are particularly long (running for 40+ syllables), then it should be examined to see if parts of the passage can be separated according to clear themes. For example:
+There are sometimes long passages of text containing a continuous chain of nominalized verbs giving a description of some place or object or describing a sequence of events. Generally we want to avoid breaking on nominalized verbs, but if these passages are particularly long (running for 40+ syllables), then it should be examined to see if parts of the passage can be separated according to clear themes. For example:
 
 >ས་གཞི་ ལག་མཐིལ་ ལྟར་ མཉམ་ ལ །_ ལྷ འི་ ཡིད་ དུ་ འོང་བ་ ཁ་དོག་ དང་ ལྡན་པ །_ དྲི་ དང་ ལྡན་པ །_<br>
 >The ground became as smooth as the palm of a hand, divinely pleasing to the mind, colorful, and fragrant.
@@ -315,7 +315,7 @@ There are sometimes long passages of text containing a continuous chain of nomin
 >ལྷ འི་ སེང་གེ འི་ ཁྲི་ དང་ ལྡན་པ །_ རིན་པོ་ཆེ་ དང་ །_ དར་ དང་ །_ མེ་ཏོག་ གི་ ཆུན་པོ་ རབ་ ཏུ་ དཔྱངས་པ །_ ལྷ འི་ དྲིལ་བུ འི་ སྒྲ ས་ བརྒྱན་པ ར་ གྱུར་ ཏེ<br>
 >It supported heavenly lion thrones with hanging garlands of jewels, cloth, and flowers, and was suffused with the sound of divine bells.
 
-This long descriptive passage can be separated into three themes “ground,” “trees,” “throne.” Although it can be debated whether the first two should go together. There should be a clearly distinguished theme for each segment that sensibly makes up a complete thought. If you have any doubts, it is better to leave it as a larger segment.
+This long descriptive passage can be separated into three themes “ground,” “trees,” “throne.” Although it can be debated whether the first two should go together. There should be a clearly distinguished theme for each segment that sensibly makes up a complete thought. You can break up large passages in this manner, but if you have any doubts, it is better to leave it as a larger segment.
 
 ##  2.C Editing English Segmentation: 
 
@@ -325,7 +325,7 @@ In general you can ignore these, except the note references will refer you to th
 
 Do keep in mind that the milestone references (marked with “$” signs) should never be placed at the end of segment, if it seems to be placed there, it should instead it should come at the beginning of the following one. A note reference on the other hand (marked with the “#” sign), if it appears in between two segments should always come at the end of segment  e.g.,
 
-**Not** like this: 
+**NOT** like this: 
 >leads them to the extinction of their suffering in the sphere of remainderless parinirvāṇa.#4 $30
 >
 >“He liberates them from the eight unwholesome factors and sets each of them on the eightfold noble path.
@@ -352,7 +352,7 @@ As described in the InterText demo, CTRL-X may be used to swap and English segme
 
 For example, consider the following two segments:
 
->བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ །_། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ །_། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན །_།
+>བསྐལ་པ་ བྱེ་བ་ ཕྲག་ བརྒྱ་ གྲངས་མེད་ དུ ། _། སྲིད་པ འི་ རྒྱ་མཚོ ར་ ངེས་པ ར་ འཁོར་བ་ དང་ ། _། ཉོན་མོངས་ དོག་པ ར་ རྟག་ ཏུ་ འཁོར་ ན །_།
 >
 >འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར །_།
 >
