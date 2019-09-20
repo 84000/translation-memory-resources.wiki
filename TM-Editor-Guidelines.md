@@ -32,15 +32,15 @@ Because in Tibetan, a single clause always ends in a conjugated verb (typically 
 - **1)** reading through the text and stopping to inspect each conjugated verb, 
 - **2)** determining if the clause governed by that verb along with all of its own grammatical adjuncts can stand on its own and doesn’t depend on the clause following it to determine its meaning, or vice versa. 
 
-If the answer to 2) is yes, then a break should be added after that clause. Note, that is will almost always include an additional particle following the conjugated verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
+If the answer to 2) is yes, then a break should be added after that clause. Note that is will almost always include an additional particle following the conjugated verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
 
-I avoid calling these segments “independent clauses” because the presence of this final particle following the conjugated verb would actually, in most all cases, make the clause a dependent one if it were following the rules of English grammar. But in principle, the segment should be able to stand on its own; the segment should include all the essential adverbs, locatives, and other adjuncts that are directly associated with the action of the verb; and, if the final particle were to be ignored, then the segment should be able to be translated into English into what would be an “independent clause.” 
+I avoid calling these segments “independent clauses” because the presence of this final particle following the conjugated verb would actually, in most all cases, make the clause a dependent one if it were following the rules of English grammar. But in principle, the segment should be able to stand on its own; the segment should include all the essential adverbs, locatives, and other adjuncts that are directly associated with the action of the verb. 
 
 Here are a few examples of completed segments created using the methodology of these guidelines:
 
 
 >དེ་ནས་ བྱང་ཆུབ་ སེམས་དཔའ་ འཕགས་པ་ སྤྱན་རས་ གཟིགས་ དབང་ཕྱུག་ དང་ །_ བྱང་ཆུབ་ སེམས་དཔའ་ ལག་ ན་ རྡོ་རྗེ་ ཏིང་ངེ་འཛིན་ དེ་ལས་ ལངས་ ནས་<br>
->Then, the bodhisattvas Noble Avalokiteśvara and Vajrapāṇi emerged from their state of concentration and
+>Then, the bodhisattvas Noble Avalokiteśvara and Vajrapāṇi emerged from their state of concentration, and
 > 
 >བཅོམ་ལྡན་ འདས་ ག་ལ་བ་ དེར་ སོང་ སྟེ་<br>
 >went to where the Blessed One was staying.
@@ -64,17 +64,17 @@ Note that the final conjugated verb is always followed by any particle that imme
 
 ### Segmenting from the Perspective of the Tibetan’s Own Grammar:
 
-As mentioned, the segmentation of the TMs should be governed by the Tibetan grammar rather than the punctuation and grammar found in its  English translation. This is because the TMs will be recalled in future translation projects, and we want to make them universally applicable to any new translation project. If the Tibetan is segmented like this in a consistent way while creating the TMs, then when a new text to be translated on a CAT platform like OmegaT is run through the script and segmented following this same methodology, there will be optimal fuzzy matching from the TM data.
+As mentioned, the segmentation of the TMs should be governed by the Tibetan grammar rather than the punctuation and grammar found in its  English translation. This is because the TMs will be recalled in future translation projects and we want to make them universally applicable to any new translation project. If the Tibetan is segmented like this in a consistent way, then when a new text to be translated on a CAT platform like OmegaT is run through the script and segmented following this same methodology, there will be optimal fuzzy matching from the TM data.
 
 Therefore, the process of editing the segments should disregard the periods, phrasing or other grammatical aspects found in the English translation. Of course, the English translation will often naturally match up with the Tibetan segmentation, but we want to avoid taking cues from the English when determining when and when not to break. 
 
 That being said, reading the English will be helpful for understanding the Tibetan text and finding where its own “complete thoughts” start and end. Especially if your Tibetan reading skills are still developing, then following the Tibetan by reading along with the English will be essential for the TM editing process. However, I want you to be very cautious in terms of letting the translator’s style influence your segmentation choices, since although we want to preserve the content of the translator’s style and phrasing of the English, we don’t want their style to govern the way the TMs are segmented.
 
-This does present an obvious challenge when the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. In this situation there is a simple solution involving duplicating and bracketing the English; it is described in detail along with some examples in section 2.C below, on editing the English segmentation.
+This does present an obvious challenge when the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. In this situation there is a simple solution involving duplicating and bracketing the English; it is described in detail along with some examples in section [2.C below, on editing the English segmentation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments).
 
 ## 2.B Pre-segmentation Performed by the Pybo-Script:
 
-As mentioned the Tibetan and English .txt files that you will be aligning will first be pre-segmented with a script. For the Tibetan a script is used that first word-tokenizes all the words and particles according to parts of speech and then will create segments with single line breaks according to anywhere a conjugated verb is found and depending on what type of particle follows it. 
+As mentioned the Tibetan and English .txt files that you will be aligning will first be pre-segmented with a script. For the Tibetan, a script is used that first word-tokenizes all the words and particles according to parts of speech and then creates segments with single line breaks after conjugated verb depending on what type of particle follows it. 
 
 Ideally we want the script to do 70% of the work in terms of creating the breaks. A few of these breaks will need to be corrected and merged again either because it erroneously tokenized a verb or particle, or it broke at a conjunction that really needs to be joined with its following clause to be understood as a complete thought. 
 
@@ -108,23 +108,23 @@ We will continue to update the script as we go, but generally the script will id
 
 Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each conjugated verb to see whether that break makes sense. You should use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan. 
 
-**Verb or Particle Mis-identified by the Script**
+**Verb or Particle Mis-identified by the Script:**
 
 As mentioned the script may mis-identify some words. Especially homographs, two words that share the same spelling, or when a verb is actually being used as a noun. Please look out for such occurrences and use your common sense to identify and 
 merge breaks that shouldn’t be there:
-> ཡང་དག་པར་ ལྟ་ ནས་* 
+> ཡང་དག་པར་ ལྟ་ ནས་*<br> 
 > From correct view... 
 
 The script identified ལྟ་ as the verb, “to look,” but it is actually the noun, “view.”
 
-**After ལས་/ ནས་ Particle that Marks Simultaneous Actions, Reason, or Otherwise Connects One Clause to Another in a Significant Way**
+**After ལས་/ ནས་ Particle that Marks Simultaneous Actions, Reason, or Otherwise Connects One Clause to Another in a Significant Way:**
 
-Usually when the ablative particle ལས་/ནས་ is placed after a conjugated verb, it will be a simple conjunction indicating a sequential clause following it and be translated into English as “and then” or just “and”. Therefore, we can usually break each of these clauses as independent segments. However, sometimes the ནས་ may signify that the actions of the two clauses it joins are simultaneous, which will typically be correlated in the English with a translation like “while”:
+Usually when the ablative particle ལས་/ནས་ is placed after a conjugated verb, it will be a simple conjunction indicating a sequential clause following it and be translated into English as “and then” or just “and”. Therefore, we can usually break each of these clauses into independent segments. However, sometimes the ནས་ may signify that the actions of the two clauses it joins are simultaneous, which will typically be correlated in the English with a translation like “while”:
 
 > རྟ་པས་ རྟ་ བཞོན་ ནས་* མེ་ མདའ་ རྒྱབ་ སོང་།<br>
 > The horseman fired the gun while riding on the horse. 
 
-- Incorrect break after conjugated verb བཞོན་ ནས་
+* = Incorrect break after conjugated verb བཞོན་ ནས་
 
 Also the ནས་ may indicate a stronger correlation between the preceding and following clauses. For instance the prior clause that may indicate the reason or place of the following one, or for some other reason the prior clause may be a necessary adjunct of the following one. Consider the following segments. The asterisk indicates where the script has made a break:
 
@@ -139,13 +139,13 @@ Also the ནས་ may indicate a stronger correlation between the preceding and
 
 In all these cases there will certainly be some gray areas. You should use your own common sense judgment for determining when the prior clause can be understood standing on its own, or needs to be merged as an adjunct to the following one.
 
-**After a ལྷག་བཅས་ Particle (སྟེ་, ཏེ་, or དེ་)**
+**After a ལྷག་བཅས་ Particle (སྟེ་, ཏེ་, or དེ་):**
 
 Usually the ལྷག་བཅས་ particle will precede a summary, reiteration or elaboration of the preceding clause or sentence. It is usually suitable to break here, and so that is why the script has been set up to break on clauses followed by a ལྷག་བཅས་, but again, use your own judgement for determining cases when the two segments should be merged:
 
 [Need to add an example of this. I currently don’t have one.]
 
-**After a ན་ Particle**
+**After a ན་ Particle:**
 
 Although the script will break after a ན་ case particle following a conjugated verb, this is one scenario that needs to be confirmed with some careful discernment. Usually the ན་ marks a conditional or temporal clause, “when...” or “if...” so technically this prior clause is an adjunct that describes the condition, time, or cause of the following clause, however, we are suggesting a break be placed here because in most cases the conditional or temporal clause can in fact stand on its own, and doesn’t require the main clause to be understood. Again, here you should read the clause to yourself and use your common sense to judge whether or not the break should be there. Here are some examples of acceptable breaks performed by the script after ན་ particles:
 
@@ -201,7 +201,7 @@ Often a series of short actions defined by conjugated verbs will be defaultly br
 
 The three verbs at the end of this segment are follow ups to the verb “ཚིམ་པ ར་ བྱས །”, they should be merged, especially since they all share the same object, “འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་” stated in the first clause.
 
-**Breaks Before Final Particle**
+**Breaks Before Final Particle:**
 
 Sometimes the script will miss a secondary particle, usually ཡང་ or ཀྱང་ that govern the final verb of a clause, in such cases they will need to be merged and split after the final particle:
 
