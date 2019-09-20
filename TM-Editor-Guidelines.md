@@ -1,14 +1,10 @@
 ## **Contents**
-
 1. [Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#1-instructions-for-aligning-tms-from-pre-segmented-text-files-using-intertext)
 2. [TM Standards](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
     1. [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
     2. [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
     3. [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2c-editing-english-segmentation)
     4. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2d-judgment-calls)
-
-
-
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
@@ -20,7 +16,7 @@ For 84000’s TM project, we will provide you with the two .txt files that you w
 Once you have become familiar with the interface, please read through and use the following guidelines while you are editing the alignment of the texts. 
 # 2. TM Standards
 
-## 2.A General Principle:
+## i General Principle:
 
 One “segment” of the text constitutes what can be understood as one complete thought. A segment should include at least one primary clause with a subject (which may be stated or just implied), a verb, and any grammatical adjuncts connected with that verb (objects, prepositions, participles, dependent clauses, etc.). A segment may necessarily contain multiple clauses if those clauses are dependent upon another main clause to be understood in terms of meaning. The segment should thus be the smallest unit of meaning that in principle can be translated into another language as a complete thought without relying on the inclusion of any of the text that precedes or follows it:
 
@@ -76,7 +72,7 @@ That being said, reading the English will be helpful for understanding the Tibet
 
 This does present an obvious challenge when the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. In this situation there is a simple solution involving duplicating and bracketing the English; it is described in detail along with some examples in section [2.C below, on editing the English segmentation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments).
 
-## 2.B Pre-segmentation Performed by the Pybo-Script:
+## ii Pre-segmentation Performed by the Pybo-Script:
 
 As mentioned the Tibetan and English .txt files that you will be aligning will first be pre-segmented with a script. For the Tibetan, a script is used that first word-tokenizes all the words and particles according to parts of speech and then creates segments with single line breaks after conjugated verb depending on what type of particle follows it. 
 
@@ -321,7 +317,7 @@ There are sometimes long passages of text containing a continuous chain of nomin
 
 This long descriptive passage can be separated into three themes “ground,” “trees,” “throne.” Although it can be debated whether the first two should go together. There should be a clearly distinguished theme for each segment that sensibly makes up a complete thought. You can break up large passages in this manner, but if you have any doubts, it is better to leave it as a larger segment.
 
-##  2.C Editing English Segmentation: 
+##  iii Editing English Segmentation: 
 
 The following section explains all the guidelines regarding the English segments and how they should be matched to the Tibetan. Note that the script will add several references to the English including: folio references, [1.b], [2.a], etc…; milestone references, $1, $2, $3, etc…; and note references #1, #2, #3, etc.
 
@@ -476,7 +472,7 @@ As the conjunctive particles that govern Tibetan clauses come attached immediate
 The formatting of lines into verses should not influence your choices for segmenting the Tibetan, nor will it be affected by the script. Therefore, you should ignore the start and end of verses and stanzas as you edit the segments, although you may very well find that they will tend to naturally match up with the clauses and segments.
 
 Note this is contrary to the older version of the TM guidelines.
-### 2.D Judgment Calls
+### iv Judgment Calls
 
 This concludes our guidelines for creating TMs. The purpose for making them so precise is because following a standard will optimize the TMs value and usefulness when used from CAT platforms. Having the [pybo-catscript](https://github.com/Esukhia/cat-scripts) makes it very convenient for translators to pre-segment the text in an efficient way, and then they will get the most out of the TM resources. 
 
