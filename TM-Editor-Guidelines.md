@@ -376,10 +376,10 @@ As has been mentioned, sometimes the English translation has compounded two Tibe
 
 For example, consider the following four Tibetan segments which needs to be linked to the English passage:
 
->ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_ <br>
->སྐྱེ་བ་ ཡང་ སྟོན ། _<br>
->འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན ། _ <br>
->རྩེ་བ་ དང་ ། _ དགའ་བ་ དང་ ། _ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན ། _ ། 
+>ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན ། <br>
+>སྐྱེ་བ་ ཡང་ སྟོན ། <br>
+>འཁོར་ལོ ས་ སྒྱུར་བ འི་ རྒྱལ་པོ་ ཡང་ སྟོན །  <br>
+>རྩེ་བ་ དང་ །  དགའ་བ་ དང་ །  བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །  ཀུ་རེ་ དང་ ། དྲི་ དང་ །  ཕྲེང་བ་ དང་ །  དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན །  ། 
 >
 >He manifests as being in the state of parinirvāṇa, as being born, as a universal monarch, and also as someone joyful who is entertained by amusements and pleasures such as women’s laughter, play, perfume, and garlands.
 
