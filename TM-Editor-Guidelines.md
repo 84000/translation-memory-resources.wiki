@@ -16,7 +16,7 @@
         5. [Alternative Sources](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#alternative-sources)
         6. [Punctuation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#punctuation)
         7. [Verses](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#verses)
-    4. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2d-judgment-calls)
+    4. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iv-judgment-calls)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
