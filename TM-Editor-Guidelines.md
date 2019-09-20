@@ -20,10 +20,10 @@ Once you have become familiar with the interface, please read through and use th
 
 One “segment” of the text constitutes what can be understood as one complete thought. A segment should include at least one primary clause with a subject (which may be stated or just implied), a verb, and any grammatical adjuncts connected with that verb (objects, prepositions, participles, dependent clauses, etc.). A segment may necessarily contain multiple clauses if those clauses are dependent upon another main clause to be understood in terms of meaning. The segment should thus be the smallest unit of meaning that in principle can be translated into another language as a complete thought without relying on the inclusion of any of the text that precedes or follows it:
 
-```
-བྲམ་ཟེའི་ ཁྱེའུ་ ཉེ་ རྒྱལ་ དབེན་པ་ ལ་ དགའ་ བས་ གནས་ མལ་ དགོན་པར་ སོང་ སྟེ །
-As the young brahmin Upatiṣya enjoyed solitude, he had gone to live in the forest,
-```
+
+>བྲམ་ཟེའི་ ཁྱེའུ་ ཉེ་ རྒྱལ་ དབེན་པ་ ལ་ དགའ་ བས་ གནས་ མལ་ དགོན་པར་ སོང་ སྟེ །<br>
+>As the young brahmin Upatiṣya enjoyed solitude, he had gone to live in the forest,
+
 
 A good way of thinking about segments in terms of length, is to read the passage out loud, and see where one would naturally punctuate with a pause before going on to the next statement. These pauses will likely be where we want to break up the segments. Abstractly, this will be more or less what is equivalent to an English sentence; however, the segmentation needs to be done from the perspective of the Tibetan grammar itself and not from its English translation. Tibetan only defines a full stop grammatically with the རྫོགས་ཚིག་ or completion particle (e.g., -འོ་, བོ་, སོ་ etc...). Unfortunately these particles come too few and far in between to make useful segmentation, so we need to determine some additional breaking points that will break passages of one or more clauses into eloquent and suitable segments. 
 
