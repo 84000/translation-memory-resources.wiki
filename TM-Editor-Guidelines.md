@@ -1,8 +1,8 @@
 ## **Contents**
 1. [Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#1-instructions-for-aligning-tms-from-pre-segmented-text-files-using-intertext)
 2. [TM Standards](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
-- 2.A [2.A General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
-- 2.B [2.B Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
+- 2.A [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
+- 2.B [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
 - 2.C [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2c-editing-english-segmentation)
 - 2.D [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2d-judgment-calls)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
@@ -22,7 +22,6 @@ One “segment” of the text constitutes what can be understood as one complete
 
 > བྲམ་ཟེའི་ ཁྱེའུ་ ཉེ་ རྒྱལ་ དབེན་པ་ ལ་ དགའ་ བས་ གནས་ མལ་ དགོན་པར་ སོང་ སྟེ །
 > As the young brahmin Upatiṣya enjoyed solitude, he had gone to live in the forest,
-
 
 A good way of thinking about segments in terms of length, is to read the passage out loud, and see where one would naturally punctuate with a pause before going on to the next statement. These pauses will likely be where we want to break up the segments. Abstractly, this will be more or less what is equivalent to an English sentence; however, the segmentation needs to be done from the perspective of the Tibetan grammar itself and not from its English translation. Tibetan only defines a full stop grammatically with the རྫོགས་ཚིག་ or completion particle (e.g., -འོ་, བོ་, སོ་ etc...). Unfortunately these particles come too few and far in between to make useful segmentation, so we need to determine some additional breaking points that will break passages of one or more clauses into eloquent and suitable segments. 
 
@@ -450,7 +449,7 @@ As the conjunctive particles that govern Tibetan clauses come attached immediate
 > ངན་འགྲོ་ ཐམས་ཅད་ ལས་ ཡོངས་སུ་ ཐར་བ ར་ མཛད་ ནས་
 > He liberated them from all the negative migrations, and
 
-> སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་ 
+> སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་
 >The essence of mind is empty, but
 
 ### Verses
