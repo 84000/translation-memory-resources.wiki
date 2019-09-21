@@ -21,7 +21,13 @@
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
 
-I have made [the following screencast](Link) that should show you everything you need to know. Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
+I have made the following screencast that should show you everything you need to know:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=https://www.youtube.com/embed/RcnVdKtmwQM
+" target="_blank"><img src="http://img.youtube.com/vi/https://www.youtube.com/embed/RcnVdKtmwQM/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
 
 For 84000’s TM project, we will provide you with the two .txt files that you will be aligning from InterText. The two texts have been prepared with a script (for anyone  applying this methodology to another TM project, [documentation for these scripts may be found here.](https://github.com/84000/translation-memory-resources/blob/master/README.md#2-scripts)) 
 
