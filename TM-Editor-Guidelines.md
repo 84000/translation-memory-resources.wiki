@@ -29,7 +29,7 @@ Additionally, there is an [online PDF guide for using InterText](https://wanthal
 
 For 84000’s TM project, we will provide you with the two .txt files that you will be aligning from InterText. The two texts have been prepared with a script (for anyone  applying this methodology to another TM project, [documentation for these scripts may be found here.](https://github.com/84000/translation-memory-resources/blob/master/README.md#2-scripts)) 
 
-As mentioned in the tutorial, when you upload the .txt files use the following dialog settings: for the English, set the "Paragraphs" to be separated by "line breaks" and the "Sentences" to be "automatically segment text using profile:default". For the Tibetan, set both "Paragraphs" and "Sentences" to be separated by "line breaks".
+As mentioned in the tutorial, when you upload the .txt files use the following dialog settings: for the English, set the "Paragraphs" to be separated by "line breaks" and the "Sentences" to be "automatically segment text using profile: default". For the Tibetan, set both "Paragraphs" and "Sentences" to be separated by "line breaks".
 
 Once you have become familiar with the interface, please read through and use the following guidelines while you are editing the alignment of the texts. 
 # 2. TM Standards
