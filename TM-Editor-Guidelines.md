@@ -23,7 +23,7 @@ To segment the texts we are using a convenient open source application called In
 
 I have made the following screencast that should show you everything you need to know:
 
-[![InterText Tutorial](https://i9.ytimg.com/vi/RcnVdKtmwQM/mq2.jpg?sqp=CNOPmuwF&rs=AOn4CLBzgBx87o73qWgRqhDExAmXIqkedg)](https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be "InterText Tutorial")
+[![InterText Tutorial](https://i.imgur.com/635acbZ.png)](https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be "InterText Tutorial")
 
 Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
 
