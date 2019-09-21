@@ -23,8 +23,7 @@ To segment the texts we are using a convenient open source application called In
 
 I have made the following screencast that should show you everything you need to know:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be" target="_blank"><img src="https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+[![InterText Tutorial](https://img.youtube.com/vi/RcnVdKtmwQM&/0.jpg)](https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be "InterText Tutorial")
 
 Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
 
