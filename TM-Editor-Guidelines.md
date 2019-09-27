@@ -7,7 +7,7 @@
     2. [Pre-segmentation Performed by the Pybo-Script:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#ii-pre-segmentation-performed-by-the-pybo-script)
         1. [What the Script Will Do](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#what-the-script-will-do)
         2. [Where to Merge (Correcting Breaks Made by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-merge-correcting-breaks-made-by-the-script)
-        3. [Where to Break (Making Addition Breaks Missed by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-break-making-addition-breaks-missed-by-the-script)
+        3. [Where to Break (Making Additional Breaks Missed by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-break-making-addition-breaks-missed-by-the-script)
     3. [Editing English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iii-editing-english-segmentation)
         1. [Changing the Sentence Order in the English](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#changing-the-sentence-order-in-the-english)
         2. [Separating Compounded English Segments](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments)
@@ -21,15 +21,9 @@
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
 
-I have made the following screencast that should show you everything you need to know:
-
-[![InterText Tutorial](https://i.imgur.com/635acbZ.png)](https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be "InterText Tutorial")
-
-Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
+I have made [the following screencast](Link) that should show you everything you need to know. Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
 
 For 84000’s TM project, we will provide you with the two .txt files that you will be aligning from InterText. The two texts have been prepared with a script (for anyone  applying this methodology to another TM project, [documentation for these scripts may be found here.](https://github.com/84000/translation-memory-resources/blob/master/README.md#2-scripts)) 
-
-As mentioned in the tutorial, when you upload the .txt files use the following dialog settings: for the English, set the "Paragraphs" to be separated by "line breaks" and the "Sentences" to be "automatically segment text using profile: default". For the Tibetan, set both "Paragraphs" and "Sentences" to be separated by "line breaks".
 
 Once you have become familiar with the interface, please read through and use the following guidelines while you are editing the alignment of the texts. 
 # 2. TM Standards
@@ -50,11 +44,11 @@ Because in Tibetan, a single clause always ends in a conjugated verb (typically 
 - **1)** reading through the text and stopping to inspect each conjugated verb, 
 - **2)** determining if the clause governed by that verb along with all of its own grammatical adjuncts can stand on its own and doesn’t depend on the clause following it to determine its meaning, or vice versa. 
 
-If the answer to 2) is yes, then a break should be added after that clause. Note that is will almost always include an additional particle following the conjugated verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
+If the answer to 2) is yes, then a break should be added after that clause. Note that it will almost always include an additional particle following the conjugated verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
 
 I avoid calling these segments “independent clauses” because the presence of this final particle following the conjugated verb would actually, in most all cases, make the clause a dependent one if it were following the rules of English grammar. But in principle, the segment should be able to stand on its own; the segment should include all the essential adverbs, locatives, and other adjuncts that are directly associated with the action of the verb. 
 
-Here are a few examples of completed segments created using the methodology of these guidelines:
+Here are a few examples of completed segments created using this methodology:
 
 
 >དེ་ནས་ བྱང་ཆུབ་ སེམས་དཔའ་ འཕགས་པ་ སྤྱན་རས་ གཟིགས་ དབང་ཕྱུག་ དང་ །_ བྱང་ཆུབ་ སེམས་དཔའ་ ལག་ ན་ རྡོ་རྗེ་ ཏིང་ངེ་འཛིན་ དེ་ལས་ ལངས་ ནས་<br>
@@ -164,7 +158,7 @@ Usually the ལྷག་བཅས་ particle will precede a summary, reiteratio
 >དེ་འོད་དེས་རེག་སྟེ་*བསྐུལ་ནས།
 >The light touched and inspired him
 
-Here for example the two verbs “” and “” share the direct object and agent. They are also two short actions that are sensibly part of the same complete thought.
+Here for example the two verbs “རེག་” and “བསྐུལ་” share the direct object and agent. They are also two short actions that are sensibly part of the same complete thought.
 
 **After a ན་ Particle:**
 
@@ -204,6 +198,7 @@ These two clauses need to be joined because the clause before the ན་ is the 
 
 > དེ་དག་ ངས་ ཆོས་ བསྟན་ ན་* ཤེས་ པར་ འགྱུར་ ནས །<br>
 > They will understand the Dharma taught by me, and
+
 Here the action of the first verb “བསྟན་ ” is the object of the verb “ཤེས་” in the second clause, so these two clauses should be kept merged into a single segment.
 
 Sometimes the conditional statement may be so brief that it should be included in the following clause if it intuitively seems part of the same complete thought.  For example: 
@@ -258,7 +253,7 @@ The break (shown here as a “$”) needs to be added manually.
 
 The script does not break after a conjugated verb followed by a case particle other than the ablative ནས་/ ལས་. It will be less common for a complete thought to end on such clauses, however, there will be some cases where it does, and you should inspect every conjugated verb and add the break if the preceding clause can stand on its own.
 
-This will happen frequently with the relational particle (ཀྱི་/སྐྱི་/གི་/-འི་/ཡི་) and 2nd/4th/7th case particle (ལ་/སུ་/ན་/-ར་/སུ་/དུ་/རུ་/ཏུ་), and sometimes, though less frequently with the instrumental (ཀྱིས་/གྱིས་/གིས་/-ས་/ཡིས་). For example:
+This will happen frequently with the relational particle (ཀྱི་/གྱི་/གི་/-འི་/ཡི་) and 2nd/4th/7th case particle (ལ་/སུ་/ན་/-ར་/སུ་/དུ་/རུ་/ཏུ་), and sometimes, though less frequently with the instrumental (ཀྱིས་/གྱིས་/གིས་/-ས་/ཡིས་). For example:
 
 > སེམས་ ཀྱི་ ངོ་བོ་ སྟོང་ ཡིན་ ལ་$<br>
 >The essence of mind is empty, but
@@ -487,7 +482,7 @@ As the conjunctive particles that govern Tibetan clauses come attached immediate
 
 ### Verses
 
-The formatting of lines into verses should not influence your choices for segmenting the Tibetan, nor will it be affected by the script. Therefore, you should ignore the start and end of verses and stanzas as you edit the segments, although you may very well find that they will tend to naturally match up with the clauses and segments.
+The formatting of lines into verses should not influence your choices for segmenting the Tibetan, nor will it be affected by the script. So we aren’t directly taking the structure of the verses into account as a cue for our segmentation, although you may very well find that they will tend to naturally match up with the clauses and segments.
 
 Note this is contrary to the older version of the TM guidelines.
 ## iv Judgment Calls
