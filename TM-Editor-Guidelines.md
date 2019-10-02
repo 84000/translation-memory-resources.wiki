@@ -466,6 +466,8 @@ Here note 3 in the Reading Room says: Translated from the Cone edition གཏི
 
 The Tibetan is flagged with a ! character.
 
+Note that 84000 publications use [the Vienna sigla conventions](https://www.istb.univie.ac.at/kanjur/rktsneu/sigla/) for referring to the different versions of the Kangyur, in which the Derge is indicated by a “D”. 
+
 ### Punctuation:
 
 Include all of the English punctuation and quote marks as is. They should be fit into the segments as is sensible, and it is no problem if an opening quote mark is contained in a segment without a matching closing quote mark.
