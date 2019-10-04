@@ -21,9 +21,25 @@
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
 
-I have made [the following screencast](Link) that should show you everything you need to know. Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
+I have made the following screencast that should show you everything you need to know:
+
+
+
+
+
+[![InterText Tutorial](https://i.imgur.com/635acbZ.png)](https://www.youtube.com/watch?v=RcnVdKtmwQM&feature=youtu.be "InterText Tutorial")
+
+
+
+
+
+
+
+Additionally, there is an [online PDF guide for using InterText](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf), although the guide contains a lot of documentation that is not necessary to read through, to simply work from the app you should just need to [read part II, chapters 7–9 here](https://wanthalf.saga.cz/repository/intertext/InterText_Editor-User_Guide.pdf#11).
 
 For 84000’s TM project, we will provide you with the two .txt files that you will be aligning from InterText. The two texts have been prepared with a script (for anyone  applying this methodology to another TM project, [documentation for these scripts may be found here.](https://github.com/84000/translation-memory-resources/blob/master/README.md#2-scripts)) 
+
+As mentioned in the tutorial, when you upload the .txt files use the following dialog settings: for the English, set the "Paragraphs" to be separated by "line breaks" and the "Sentences" to be "automatically segment text using profile: default". For the Tibetan, set both "Paragraphs" and "Sentences" to be separated by "line breaks".
 
 Once you have become familiar with the interface, please read through and use the following guidelines while you are editing the alignment of the texts. 
 # 2. TM Standards
