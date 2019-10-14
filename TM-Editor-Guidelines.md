@@ -136,7 +136,7 @@ We will continue to update the script as we go, but generally the script will id
 
 Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each conjugated verb to see whether that break makes sense. You can use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan. 
 
-###**Verb or Particle Mis-identified by the Script:**
+### **Verb or Particle Mis-identified by the Script:**
 
 As mentioned the script may mis-identify some words. Especially homographs, two words that share the same spelling, or when a verb is actually being used as a noun. Please look out for such occurrences and use your common sense to identify and 
 merge breaks that shouldn’t be there:
@@ -145,7 +145,7 @@ merge breaks that shouldn’t be there:
 
 The script identified ལྟ་ as the verb, “to look,” but it is actually the noun, “view.”
 
-###**After ལས་/ ནས་ Particle that Marks Simultaneous Actions, Reason, or Otherwise Connects One Clause to Another in a Significant Way:**
+### **After ལས་/ ནས་ Particle that Marks Simultaneous Actions, Reason, or Otherwise Connects One Clause to Another in a Significant Way:**
 
 Usually when the ablative particle ལས་/ནས་ is placed after a conjugated verb, it will be a simple conjunction indicating a sequential clause following it and be translated into English as “and then” or just “and”. Therefore, we can usually break each of these clauses into independent segments. However, sometimes the ནས་ may signify that the actions of the two clauses it joins are simultaneous, which will typically be correlated in the English with a translation like “while”:
 
@@ -167,7 +167,7 @@ Also the ནས་ may indicate a stronger correlation between the preceding and
 
 In all these cases there will certainly be some gray areas. You should use your own common sense judgment for determining when the prior clause can be understood standing on its own, or needs to be merged as an adjunct to the following one.
 
-###**After a ལྷག་བཅས་ Particle (སྟེ་, ཏེ་, or དེ་):**
+### **After a ལྷག་བཅས་ Particle (སྟེ་, ཏེ་, or དེ་):**
 
 Usually the ལྷག་བཅས་ particle will precede a summary, reiteration or elaboration of the preceding clause or sentence. It is usually suitable to break here, and so that is why the script has been set up to break on clauses followed by a ལྷག་བཅས་, but again, use your own judgement for determining cases when the two segments should be merged:
 
@@ -176,7 +176,7 @@ Usually the ལྷག་བཅས་ particle will precede a summary, reiteratio
 
 Here for example the two verbs “རེག་” and “བསྐུལ་” share the direct object and agent. They are also two short actions that are sensibly part of the same complete thought.
 
-###**After a ན་ Particle:**
+### **After a ན་ Particle:**
 
 Although the script will break after a ན་ case particle following a conjugated verb, this is one scenario that needs to be confirmed with some careful discernment. Usually the ན་ marks a conditional or temporal clause, “when...” or “if...” so technically this prior clause is an adjunct that describes the condition, time, or cause of the following clause, however, we are suggesting a break be placed here because in most cases the conditional or temporal clause can in fact stand on its own, and doesn’t require the main clause to be understood. Again, here you should read the clause to yourself and use your common sense to judge whether or not the break should be there. Here are some examples of acceptable breaks performed by the script after ན་ particles:
 
@@ -224,7 +224,7 @@ Sometimes the conditional statement may be so brief that it should be included i
 
 Cases like these should be determined according to your own judgement. It is good to ask yourself whether the segment is a useful piece of information. Exceedingly short TMs of just a few syllables such as “དེ་ དག་ བྱས་ ན་ = Then later” certainly will not provide a translator with any useful information when it is recalled and need to be given more context to be a useful TM.
 
-###**Short Series of Actions:**
+### **Short Series of Actions:**
 
 Often a series of short actions defined by conjugated verbs will be defaultly broken by the script. These should be joined, especially if they are the subject or object of another verb in another clause:
 
@@ -233,7 +233,7 @@ Often a series of short actions defined by conjugated verbs will be defaultly br
 
 The three verbs at the end of this segment are follow ups to the verb “ཚིམ་པ ར་ བྱས །”, they should be merged, especially since they all share the same object, “འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་” stated in the first clause.
 
-###**Breaks Before a Secondary Final Particle:**
+### **Breaks Before a Secondary Final Particle:**
 
 Sometimes the script will miss a secondary particle, usually ཡང་ or ཀྱང་ that govern the final verb of a clause, in such cases they will need to be merged and split after the final particle:
 
@@ -241,7 +241,7 @@ Sometimes the script will miss a secondary particle, usually ཡང་ or ཀྱ
 
 Here the script made a break at the “ * ”, but it needed to be merged and then the break applied after the ཡང་ (shown here with the “$” symbol)
 
-###**Final རྫོགས་ཚིག་, or Completion particles (-འོ།, མོ།, སོ༏, etc...):**
+### **Final རྫོགས་ཚིག་, or Completion particles (-འོ།, མོ།, སོ༏, etc...):**
 
 Since the completion particle is a full stop, then this is the one case where we are 98% sure that a segment would end here. However, there are still some cases where you will want to change or readjust these breaks after the completion particle made by the script, for example:
 
@@ -254,7 +254,7 @@ Since the completion particle is a full stop, then this is the one case where we
 
 In addition to correcting unwanted breaks made by the script, you should add additional breaks following the guidelines that follow:
 
-###**Mis-identified Words:**
+### **Mis-identified Words:**
 
 Again, the script will miss some conjugated verbs, usually because they were mis-identified as nouns or particles. For instance, currently the script will miss the imperative verb form, གྱིས་ of the verb, བགྱིད་ (“to do, perform”) because it will consider it to be the instrumental case particle. We haven’t adjusted the script to account for this because the instrumental particle is more common.
 
@@ -265,7 +265,7 @@ The break (shown here as a “$”) needs to be added manually.
 
 (The “$” symbol will be used in all the following examples to show where a manually entered break is needed.)
 
-###**Conjugated Verbs Followed by Other Case or Non-case Particles that Are Not Segmented by The Script:**
+### **Conjugated Verbs Followed by Other Case or Non-case Particles that Are Not Segmented by The Script:**
 
 The script does not break after a conjugated verb followed by a case particle other than the ablative ནས་/ ལས་. It will be less common for a complete thought to end on such clauses, however, there will be some cases where it does, and you should inspect every conjugated verb and add the break if the preceding clause can stand on its own.
 
@@ -303,7 +303,7 @@ In general, try to apply the breaks to non-case particles less often, since thes
 
 In general we should not place breaks after nominalized verbs (+ -པ་/བ་/པར་ etc...). However, there may be some cases where a break after a nominalized verb makes sense. In particular consider the two following cases: 
 
-###**Verbs of Quoted Speech and Thought:**
+### **Verbs of Quoted Speech and Thought:**
 
 Usually verbs of speech such as “བཅོམ་ལྡན་འདས་ཀྱིས་བཀའ་སྩལ་པ། The Blessed One said” or “དེས་སྨྲས་པ། They replied.” Are stated before or after quoted speech and the verb is not conjugated but nominalized (“བཀའ་སྩལ་པ།” or “སྨྲས་པ།”). In these cases we actually should break these phrases off as their own segments separated from their quoted speech. The same applies to verbs of quoted though “སྙམ་པ་”. This is because they don’t need to be included in the quoted passage to be understood; often times they are quite verbose and omitted in the English translation; and so including them in the quoted speech would make those TMs longer and less likely to trigger fuzzy matches. 
 
@@ -331,7 +331,7 @@ There are of course be exceptions to this rule: if a modifier is inserted in the
 > ཤེས་ལྡན་ དག་ ཨེ་མ་འདི་ དམག་ མང་པོ་ དང་ ལྡན་ནོ་ ཞེས་ སྨྲས་པས།<br>
 > He said, “Gentlemen! It is awesome to behold!”
 
-###**Long Descriptive Passages Using Nominalized Verbs**
+### **Long Descriptive Passages Using Nominalized Verbs**
  
 There are sometimes long passages of text containing a continuous chain of nominalized verbs giving a description of some place or object or describing a sequence of events. Generally we want to avoid breaking on nominalized verbs, but if these passages are particularly long (running for 40+ syllables), then it should be examined to see if parts of the passage can be separated according to clear themes. For example:
 
