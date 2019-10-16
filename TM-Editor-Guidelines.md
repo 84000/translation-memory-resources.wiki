@@ -27,7 +27,7 @@ I have made the following screencast that should show you everything you need to
 
 
 
-[![InterText Tutorial](https://i.imgur.com/635acbZ.png)](https://www.youtube.com/watch?v=hgzmgw3cR_g "InterText Tutorial")
+[![InterText Tutorial](https://i.imgur.com/635acbZ.png)](https://www.youtube.com/watch?v=crCsE3EezyY "InterText Tutorial")
 
 
 
