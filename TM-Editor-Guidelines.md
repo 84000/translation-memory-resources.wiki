@@ -15,7 +15,7 @@
         4. [Conjunctions](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#conjunctions-and-and-but-translated-for-%E0%BD%93%E0%BD%A6-%E0%BD%A3%E0%BD%A6-and-similar-particles)
         5. [Verses](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#verses)
         6. [Words or Phrases Omitted or Added within the English Translation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#words-or-phrases-omitted-or-added-within-the-english-translation)
-    4. [Flagging Problematic Segments](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iv-flagging-problematic-segments)
+    4. [Flagging Problematic Segments:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iv-flagging-problematic-segments)
         1. [Marking Errors](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#marking-errors)
         2. [Alternative Sources](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#alternative-sources) 
     5. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#v-judgment-calls) 
@@ -106,7 +106,7 @@ Therefore, the process of editing the segments should disregard the periods, phr
 
 This does present an obvious challenge when the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. In this situation there is a simple solution involving duplicating and bracketing the English; it is described in detail along with some examples in section [2.C below, on editing the English segmentation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments).
 
-## ii Pre-segmentation Performed by the Pybo-Script:
+## ii Editing the Tibetan Segmentation:
 
 As mentioned the Tibetan and English .txt files that you will be aligning will first be pre-segmented with a script. For the Tibetan, a script is used that first word-tokenizes all the words and particles according to parts of speech and then creates segments with single line breaks after conjugated verb depending on what type of particle follows it.
 
@@ -114,7 +114,7 @@ Ideally we want the script to do 70% of the work in terms of creating the breaks
 
 Then a few additional breaks will need to be added for conjunctions that are not broken by default, but *do* in fact mark the boundary of a complete thought.
 
-### What the Script Will Do
+### Pre-segmentation Performed by the Pybo-Script:
 
 We will continue to update the script as we go, but generally the script will identify the conjugated verbs (i.e., *not* the nominalized ones containing the markers +པ་/བ་/པར་ etc...), and create a break under the following conditions:
 
