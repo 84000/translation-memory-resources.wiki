@@ -4,7 +4,7 @@
     1. [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#i-general-principle)
         1. [Placing Segment Breaks According to Conjugated Verbs](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#placing-segment-breaks-according-to-conjugated-verbs)
         2. [Segmenting from the Perspective of the Tibetan’s Own Grammar](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#segmenting-from-the-perspective-of-the-tibetans-own-grammar)
-    2. [Editing the Tibetan Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#ii-editing-the-tibetan-segmention)
+    2. [Editing the Tibetan Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#ii-editing-the-tibetan-segmentation)
         1. [Pre-segmentation Performed by the Pybo-Script](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#pre-segmentation-performed-by-the-pybo-script)
         2. [Where to Merge (Correcting Breaks Made by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-merge-correcting-breaks-made-by-the-script)
         3. [Where to Break (Making Additional Breaks Missed by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-break-making-addition-breaks-missed-by-the-script)
