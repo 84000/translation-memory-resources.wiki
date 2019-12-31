@@ -8,7 +8,7 @@
         1. [Pre-segmentation Performed by the Pybo-Script](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#pre-segmentation-performed-by-the-pybo-script)
         2. [Where to Merge (Correcting Breaks Made by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-merge-correcting-breaks-made-by-the-script)
         3. [Where to Break (Making Additional Breaks Missed by the Script)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#where-to-break-making-addition-breaks-missed-by-the-script)
-    3. [Editing the English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iii-editing-the-english-segmentation)
+    3. [Editing the English Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#iii-editing-english-segmentation)
         1. [Changing the Sentence Order in the English](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#changing-the-sentence-order-in-the-english)
         2. [Separating Compounded English Segments](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments)
         3. [Punctuation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#punctuation)
@@ -19,7 +19,7 @@
         1. [Marking Errors](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#marking-errors)
         2. [Alternative Sources](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#alternative-sources) 
     5. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#v-judgment-calls) 
-    6. [Cheat Sheet](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#cheat-sheet)
+    6. [Cheat Sheet](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-cheat-sheet)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
