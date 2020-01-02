@@ -2,7 +2,7 @@
 1. [Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#1-instructions-for-aligning-tms-from-pre-segmented-text-files-using-intertext)
 2. [TM Standards](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#2-tm-standards)
     1. [General Principle:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#i-general-principle)
-        1. [Placing Segment Breaks According to Conjugated Verbs](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#placing-segment-breaks-according-to-conjugated-verbs)
+        1. [Placing Segment Breaks According to Inflected Verbs](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#placing-segment-breaks-according-to-inflected-verbs)
         2. [Segmenting from the Perspective of the Tibetan’s Own Grammar](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#segmenting-from-the-perspective-of-the-tibetans-own-grammar)
     2. [Editing the Tibetan Segmentation:](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#ii-editing-the-tibetan-segmentation)
         1. [Pre-segmentation Performed by the Pybo-Script](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#pre-segmentation-performed-by-the-pybo-script)
@@ -60,7 +60,7 @@ A “segment” of the text constitutes what can be understood as one complete t
 
 A good way of thinking about segments in terms of length, is to read the passage out loud, and see where one would naturally punctuate with a pause before going on to the next statement. These pauses will likely be where we want to break up the segments. Abstractly, this will be more or less what is equivalent to an English sentence; however, the segmentation needs to be done from the perspective of the Tibetan grammar itself and not from its English translation. Tibetan only defines a full stop grammatically with the རྫོགས་ཚིག་ or completion particle (e.g., -འོ་, བོ་, སོ་ etc...). Unfortunately these particles come too few and far in between to make useful segmentation, so we need to determine some additional breaking points that will break passages of one or more clauses into eloquent and suitable segments.
 
-### Placing Segment Breaks According to Conjugated Verbs:
+### Placing Segment Breaks According to Inflected Verbs:
 
 Because in Tibetan, the typical grammatical order is *subject*, *object*, *verb*, a single clause always ends in an inflected verb (inflected into the past, present, future, etc.). These verbs need to be the focal point for determining when a break should and should not occur between any two clauses. Therefore the process for segmenting the Tibetan generally involves:
 - **1)** reading through the text and stopping to inspect each inflected verb,
@@ -535,5 +535,3 @@ We would also like to hear from you if you have any feedback or suggestions for 
 ## vi Cheat Sheet
 
 A summary of these segmentation standards are outlined in this cheat sheet here. (TO BE ADDED)
-
-  
