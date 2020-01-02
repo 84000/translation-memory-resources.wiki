@@ -144,9 +144,9 @@ Just because the script makes a break does not mean it should be unequivocally a
 
 In the following examples an asterix “*” will represent a break created by the script:
 
-### **Verb or Particle Mis-identified by the Script:**
+### **Verb or Particle Misidentified by the Script:**
 
-As mentioned the script may mis-identify some words. Especially homographs, two words that share the same spelling, or when a verb is actually being used as a noun. Please look out for such occurrences and use your common sense to identify and
+As mentioned the script may misidentify some words. Especially homographs, two words that share the same spelling, or when a verb is actually being used as a noun. Please look out for such occurrences and use your common sense to identify and
 merge breaks that shouldn’t be there:
 
 > ཡང་དག་པར་ ལྟ་ ནས་*<br>
