@@ -242,17 +242,9 @@ Often a series of short actions defined by inflected verbs will be defaultly bro
 
 The three verbs at the end of this segment are follow ups to the verb “ཚིམ་པ ར་ བྱས །”, they should be merged, especially since they all share the same object, “འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་” stated in the first clause.
 
-### **Breaks Before a Secondary Final Particle:**
+### **Final རྫོགས་ཚིག་, or Completion particles (-འོ།, མོ།, སོ།, etc...):**
 
-Sometimes the script will miss a secondary particle, usually ཡང་ or ཀྱང་ that govern the final verb of a clause, in such cases they will need to be merged and split after the final particle:
-
-> ང་ རྒྱལ་ རྒྱགས་ དང་ བརླང་ བ་ སྤངས་ ནས་ * ཀྱང་ །_།$<br>
-
-Here the script made a break at the “ * ”, but it needed to be merged and then the break applied after the ཡང་ (shown here with the “$” symbol)
-
-### **Final རྫོགས་ཚིག་, or Completion particles (-འོ།, མོ།, སོ༏, etc...):**
-
-Since the completion particle is a full stop, then this is the one case where we are 95% sure that a segment would end here. However, there are still some cases where you will want to change or readjust these breaks after the completion particle made by the script, for example:
+Since the རྫོགས་ཚིག་ completion particle is a full stop, then this is the one case where we are 95% sure that a segment would end here. However, there are still some cases where you will want to change or readjust these breaks after the completion particle made by the script, for example:
 
 > དེ་དག་ ནི་ ཆོས་ མ་ བསྟན་ ན་ ནི་ ཤེས་ པར་ མི་ འགྱུར་ རོ་* སྙམ་ མོ།<br>
 > He thought, “but they will not understand the Dharma if I do not teach it.”
