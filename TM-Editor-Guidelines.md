@@ -66,7 +66,7 @@ Because in Tibetan, the typical grammatical order is *subject*, *object*, *verb*
 - **1)** reading through the text and stopping to inspect each inflected verb,
 - **2)** determining if the clause governed by that verb along with all of its own grammatical adjuncts can stand on its own and doesn’t depend on the clause following it to determine its meaning, or vice versa.
 
-If the answer to 2) is yes, then a break should be added after that clause. Note that it will almost always include an additional particle following the conjugated verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
+If the answer to 2) is yes, then a break should be added after that clause. Note that it will almost always include an additional particle following the inflected verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
 
 I avoid calling these segments “independent clauses” because the presence of this final particle following the inflected verb would actually, in most all cases, make the clause a dependent one if it the Tibetan particles were forced into the parameters of English grammar. But in principle, any one segment should be able to stand on its own; the segment should include all the essential adverbs, locatives, and other adjuncts that are directly associated with the action of the verb. 
 
@@ -96,7 +96,7 @@ Here are a few examples of segments created using this methodology:
 
 You may notice with these examples that there are some gray areas when determining when an adjectival clause is considered to be an adjunct to an adjacent clause. In such cases you should use your own judgment as to when a clause should be split. In such consideration the length of the clause should also be taken into consideration; an exceedingly long TM segment will be less useful as a resource. However, when a long list of nouns is the subject or object of a verb as in the last segment in the example above, then these need to be joined with their governing verb for the segment to be correctly understood, even if it is quite long. 
 
-Note that the final conjugated verb is almost always to be followed by any particle that immediately follows it. Also, if the segment ends on a double *shad*, “།_།”, the break should always occur after the second and final *shad*, as seen in the examples above. This follows the Tibetan rules of grammar, and we should never see a *shad* occuring at the beginning of a segment.
+Note that in almost all cases any final particles immediately following the last inflected verb should be included at the end of the segment. Also, if the segment ends on a double *shad*, “།_།”, the break should always occur after the second and final *shad*, as seen in the examples above. This follows the Tibetan rules of grammar, and we should never see a *shad* occuring at the beginning of a segment.
 
 ### Segmenting from the Perspective of the Tibetan’s Own Grammar:
 
@@ -116,7 +116,7 @@ Then a few additional breaks will need to be added for conjunctions that are not
 
 ### Pre-segmentation Performed by the Pybo-Script:
 
-We will continue to update the script as we go, but generally the script will identify the conjugated verbs (i.e., *not* the nominalized ones containing the markers +པ་/བ་/པར་ etc...), and create a break under the following conditions:
+We will continue to update the script as we go, but generally the script will identify the inflected verbs (i.e., *not* the nominalized ones containing the markers +པ་/བ་/པར་ etc...), and create a break under the following conditions:
 
 - A segment break will be made after an inflected verb followed by a completion particle (རྫོགས་ཚིག) followed by a *shad* ། ending.
 
@@ -140,7 +140,7 @@ We will continue to update the script as we go, but generally the script will id
 
 ## **Where to Merge (Correcting Breaks Made by the Script):**
 
-Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each conjugated verb to see whether that break makes sense. You can use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan.
+Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each inflected verb to see whether that break makes sense. You can use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan.
 
 In the following examples an asterix “*” will represent a break created by the script:
 
@@ -156,12 +156,12 @@ The script identified ལྟ་ as the verb, “to look,” but it is actually t
 
 ### **After ལས་/ ནས་ Particle that Marks Simultaneous Actions, Reason, or Otherwise Connects One Clause to Another in a Significant Way:**
 
-Usually when the ablative particle ལས་/ནས་ is placed after a conjugated verb, it will be a simple conjunction indicating a sequential clause following it and be translated into English as “and then” or just “and”. Therefore, we can usually break each of these clauses into independent segments. However, sometimes the ནས་ may signify that the actions of the two clauses it joins are simultaneous, which will typically be correlated in the English with a translation like “while”:
+Usually when the ablative particle ལས་/ནས་ is placed after a inflected verb, it will be a simple conjunction indicating a sequential clause following it and be translated into English as “and then” or just “and”. Therefore, we can usually break each of these clauses into independent segments. However, sometimes the ནས་ may signify that the actions of the two clauses it joins are simultaneous, which will typically be correlated in the English with a translation like “while”:
 
 > རྟ་པས་ རྟ་ བཞོན་ ནས་* མེ་ མདའ་ རྒྱབ་ སོང་།<br>
 > The horseman fired the gun while riding on the horse.
 
-* An incorrect break after conjugated verb བཞོན་ ནས་
+* An incorrect break after inflected verb བཞོན་ ནས་
 
 Also the ནས་ may indicate a stronger correlation between the preceding and following clauses. For instance the prior clause that may indicate the reason or place of the following one, or for some other reason the prior clause may be a necessary adjunct of the following one. Consider the following segments:
 
@@ -187,7 +187,7 @@ Here for example the two verbs “རེག་” and “བསྐུལ་” s
 
 ### **After a ན་ Particle:**
 
-Although the script will break after a ན་ case particle following a conjugated verb, this is one scenario that needs to be confirmed with some careful discernment. Usually the ན་ marks a conditional or temporal clause, “when...” or “if...” so technically this prior clause is an adjunct that describes the condition, time, or cause of the following clause, however, we are suggesting a break be placed here because in most cases the conditional or temporal clause can in fact stand on its own, and doesn’t require the main clause to be understood. Again, here you should read the clause to yourself and use your common sense to judge whether or not the break should be there. Here are some examples of acceptable breaks performed by the script after ན་ particles:
+Although the script will break after a ན་ case particle following an inflected verb, this is one scenario that needs to be confirmed with some careful discernment. Usually the ན་ marks a conditional or temporal clause, “when...” or “if...” so technically this prior clause is an adjunct that describes the condition, time, or cause of the following clause, however, we are suggesting a break be placed here because in most cases the conditional or temporal clause can in fact stand on its own, and doesn’t require the main clause to be understood. Again, here you should read the clause to yourself and use your common sense to judge whether or not the break should be there. Here are some examples of acceptable breaks performed by the script after ན་ particles:
 
 > རྒྱལ་བའི་ ཆོས་ རྣམས་ སྨོན་པར་ བྱེད་པའི་ མདོ་སྡེ་ འདི །_། གཞན་ ལ་ ཡུད་ ཙམ་ གཅིག་ ཅིག་ སྟོན་པར་ བྱེད་ གྱུར་ ན།<br>
 > “Yet if for just a brief moment, Another teaches others this sūtra, That points to the Dharma of the victorious ones,
@@ -235,7 +235,7 @@ To make such judgement calls, It is good to ask yourself whether the segment is 
 
 ### **Short Series of Actions:**
 
-Often a series of short actions defined by conjugated verbs will be defaultly broken by the script. These should be joined, especially if they are the subject or object of another verb in another clause:
+Often a series of short actions defined by inflected verbs will be defaultly broken by the script. These should be joined, especially if they are the subject or object of another verb in another clause:
 
 > འཁོར་ གྱི་ དཀྱིལ་འཁོར་ དེ་དག་ ཆོས་ དང་ ལྡན་པ འི་ གཏམ་ གྱིས་ ཚིམ་པ ར་ བྱས །_ *བསྐུལ །_ *གཟེངས་བསྟོད །_ ཡང་དག་ པར་ དགའ་བ ར་ བྱས་ ཏེ །_<br>
 > he pleased his surrounding retinue with a teaching on Dharma, and encouraged, uplifted, and complimented them.
@@ -265,18 +265,18 @@ In addition to correcting unwanted breaks made by the script, you should add add
 
 The “$” symbol will be used in all the following examples to show where a manually entered break is needed:
 
-### **Mis-identified Words:**
+### **Misidentified Words:**
 
-Again, the script will miss some conjugated verbs, usually because they were mis-identified as nouns or particles. For instance, currently the script will miss the imperative verb form, གྱིས་ of the verb, བགྱིད་ (“to do, perform”) because it will consider it to be the instrumental case particle. We haven’t adjusted the script to account for this because the instrumental particle is more common.
+Again, the script will miss some inflected verbs, usually because they were misidentified as nouns or particles. For instance, currently the script will miss the imperative verb form, གྱིས་ of the verb, བགྱིད་ (“to do, perform”) because it will consider it to be the instrumental case particle. We haven’t adjusted the script to account for this because the instrumental particle is more common.
 
 > མི་མཆོག་ ལ་ ནི་ མྱུར་ དུ་ བལྟ་བ ར་ གྱིས །_།$<br>
 > Quickly, behold the supreme person!
 
 The break here (“$”) needs to be added manually.
 
-### **Conjugated Verbs Followed by Other Case or Non-case Particles that Are Not Segmented by The Script:**
+### **Inflected Verbs Followed by Other Case or Non-case Particles that Are Not Segmented by The Script:**
 
-The script does not break after a conjugated verb followed by a case particle other than the ablative ནས་/ ལས་. It will be less common for a complete thought to end on such clauses, however, there will be some cases where it does, and you should inspect every conjugated verb and add the break if the preceding clause can stand on its own.
+The script does not break after an inflected verb followed by a case particle other than the ablative ནས་/ ལས་. It will be less common for a complete thought to end on such clauses, however, there will be some cases where it does, and you should inspect every inflected verb and add the break if the preceding clause can stand on its own.
 
 This will happen frequently with the relational particle (ཀྱི་/གྱི་/གི་/-འི་/ཡི་) and 2nd/4th/7th case particle (ལ་/སུ་/ན་/-ར་/སུ་/དུ་/རུ་/ཏུ་), and sometimes, though less frequently with the instrumental (ཀྱིས་/གྱིས་/གིས་/-ས་/ཡིས་). For example:
 
@@ -314,7 +314,7 @@ In general we should not place breaks after nominalized verbs (+ -པ་/བ་/
 
 ### **Verbs of Quoted Speech and Thought:**
 
-Usually verbs of speech such as “བཅོམ་ལྡན་འདས་ཀྱིས་བཀའ་སྩལ་པ། The Blessed One said” or “དེས་སྨྲས་པ། They replied.” Are stated before or after quoted speech and the verb is not conjugated but nominalized (“བཀའ་སྩལ་པ།” or “སྨྲས་པ།”). In these cases we actually should break these phrases off as their own segments separated from their quoted speech. The same applies to verbs of quoted though “སྙམ་པ་”. This is because they don’t need to be included in the quoted passage to be understood; often times they are quite verbose and omitted in the English translation; and so including them in the quoted speech would make those TMs longer and less likely to trigger fuzzy matches.
+Usually verbs of speech such as “བཅོམ་ལྡན་འདས་ཀྱིས་བཀའ་སྩལ་པ། The Blessed One said” or “དེས་སྨྲས་པ། They replied.” Are stated before or after quoted speech and the verb is nominalized (“བཀའ་སྩལ་པ།” or “སྨྲས་པ།”). In these cases we actually should break these phrases off as their own segments separated from their quoted speech. The same applies to verbs of quoted though “སྙམ་པ་”. This is because they don’t need to be included in the quoted passage to be understood; often times they are quite verbose and omitted in the English translation; and so including them in the quoted speech would make those TMs longer and less likely to trigger fuzzy matches.
 
 Therefore these statements of thinking or speech should be sectioned off into their own segments:
 
@@ -424,7 +424,7 @@ For example, consider the following four Tibetan segments which needs to be link
 >
 >He manifests as being in the state of parinirvāṇa, as being born, as a universal monarch, and also as someone joyful who is entertained by amusements and pleasures such as women’s laughter, play, perfume, and garlands.
 
-Since each of these Tibetan segments is a complete clause with the final conjugated verb “སྟོན་”, The English should be reduplicated and bracketed when matched to each Tibetan segment in the following manner:
+Since each of these Tibetan segments is a complete clause with the final inflected verb “སྟོན་”, The English should be reduplicated and bracketed when matched to each Tibetan segment in the following manner:
 
 >ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_<br>
 >He manifests as being in the state of parinirvāṇa,
@@ -454,7 +454,7 @@ Include all of the English punctuation and quote marks as is. They should be fit
 
 ### Conjunctions “and” and “but” translated for “ནས་” “ལས་” and similar particles:
 
-As the conjunctive particles that govern Tibetan clauses come attached immediately after the final conjugated verb, and since we are segmenting from the perspective of the Tibetan grammar, when this particle is translated in English as a conjunction such as “and”, “but”, “then”, etc… This should be reflected as it is in the English, even if it seems to be hanging at the end of a clause from the perspective of the English:
+As the conjunctive particles that govern Tibetan clauses come attached immediately after the final inflected verb, and since we are segmenting from the perspective of the Tibetan grammar, when this particle is translated in English as a conjunction such as “and”, “but”, “then”, etc… This should be reflected as it is in the English, even if it seems to be hanging at the end of a clause from the perspective of the English:
 
 > ངན་འགྲོ་ ཐམས་ཅད་ ལས་ ཡོངས་སུ་ ཐར་བ ར་ མཛད་ ནས་<br>
 > He liberated them from all the negative migrations, and
@@ -535,3 +535,5 @@ We would also like to hear from you if you have any feedback or suggestions for 
 ## vi Cheat Sheet
 
 A summary of these segmentation standards are outlined in this cheat sheet here. (TO BE ADDED)
+
+  
