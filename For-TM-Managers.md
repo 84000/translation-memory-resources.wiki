@@ -1,7 +1,5 @@
 ## For TM Managers
 
-(This section not necessary to read unless you are managing a TM project)
-
 If you are managing a group of TM editors for another translation project, it should be easy to emulate the guidelines outlined here or adapt them to your own methodology. The pre-process and post-process scripts will need to be adapted according to the markup data you want to include in your final TMs. If you are familiar with python script you should be able to adjust the scripts as needed in the repository, but contact Celso (celso.wilkinson@gmail.com) if you need help setting it up. 
 
 Also, it is likely you will need to train TM editors and review their work. I would recommend having them read the standards and try the alignment themselves following the tutorial. Most likely, you will need to give them occasional reviews and/or feedback in order to confirm that they are suitably following the guidelines according to your expectations. For this I would recommend collecting their submitted alignments, exporting the alignment as a .tmx file, importing the alignment to a spreadsheet using MS Excel’s import feature, pasting that alignment into a googlesheet, and sharing it with the TM editor for review. From the googlesheet it will be easy to add comments and corrections to the adjacent columns to provide any needed feedback for their work. 
