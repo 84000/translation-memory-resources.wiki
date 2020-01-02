@@ -44,16 +44,16 @@ For 84000’s TM project, we will provide you with the two .txt files that you w
 
 As mentioned in the tutorial, when you upload the .txt files use the following dialog settings: for the English, set the "Paragraphs" to be separated by "line breaks" and the "Sentences" to be "automatically segment text using profile: default". For the Tibetan, set both "Paragraphs" and "Sentences" to be separated by "line breaks".
 
-Once you have become familiar with the interface, please read through and use the following guidelines while you are editing the alignment of the texts. These standards are summarized in [a cheatsheet at the end](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#cheat-sheet)
+Once you have become familiar with the interface, please read through and use the following guidelines while you are editing the alignment of the texts. These standards are summarized in [a cheatsheet at the end.](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-cheat-sheet)
 # 2. TM Standards
 
-The following is a set of recommended standards for segmenting translation memories according to what can be loosely be understood as the “sentence” or “complete thought” found in the source-Tibetan. The examples here all use English as the target language, although since these standards focus on the Tibetan grammar, it is hoped that this methodology may be adapted to any target language pairing. 
+The following is a set of recommended standards for segmenting translation memories according to what can be loosely be understood as the “sentence” or “complete thought” found in the source-Tibetan. The examples here all use English as the target language, although since these standards focus on the Tibetan grammar, it is hoped that this methodology may be adapted to be paired with any target-language. 
 
-When creating the segmentation, it is expected that there will be some degree of subjectivity onpart of the translator or TM editor defining the length, start, and end of each segment. After surveying many different scenarios, source-genres, and translation styles, we have determined that it is necessary to leave these rules somewhat flexible. If the rules are too rigidly defined, there will inevitably be scenarios where too many of the TM segments will be too long to be of any use, and this is particularly the case with classical Tibetan texts that notoriously use frequent run-on phrases. However, if we can create some general principles and guidelines that can be agreed upon, then our TM resources will be much more useful, both for translators retrieving their own past translations for consistency and recall, as well allowing TMs to be archived and shared between translators.
+When creating the segmentation, it is expected that there will be some degree of subjectivity onpart of the TM editor defining the length, start, and end of each segment. After surveying many different scenarios, source-genres, and translation styles, we have determined that it is necessary to leave these rules somewhat flexible. If the rules are too rigidly defined, there will inevitably be scenarios where too many of the TM segments will be too long to be of any use, and this is particularly the case with classical Tibetan texts that notoriously use frequent run-on phrases. However, if we can create some general principles and guidelines that can be agreed upon, then our TM resources will be much more useful, both for translators retrieving their own past translations for consistency and recall, as well allowing TMs to be archived and shared between translators.
 
 ## i General Principle:
 
-A “segment” of the text constitutes what can be understood as one complete thought. In principle, it should be the most basic phrase-level unit of text that can be correctly understood without relying on any grammatical modifiers that may happen to precede or follow the segment. A segment should include at least one primary clause containing (A) a subject (which may be stated or just implied), (B) a verb, and (C) any grammatical adjuncts connected with that verb (objects, prepositions, participles, dependent clauses, etc.). A segment may necessarily contain multiple clauses if those clauses are dependent upon another main clause to be correctly read. The segment should thus be the smallest span of text that the translator will conceptually translate as one unit. Here is a simple example:
+A “segment” of the text constitutes what can be understood as one complete thought. In principle, it should be the most basic phrase-level unit of text that can be correctly understood without relying on any grammatical modifiers that may happen to precede or follow the segment. A segment should include at least one primary clause containing (A) a subject, which may be actually stated or just implied, (B) a verb, and (C) any grammatical adjuncts connected with that verb (objects, prepositions, participles, dependent clauses, etc.). A segment may necessarily contain multiple clauses if those clauses are dependent upon another main clause to be correctly read. The segment should thus be the smallest span of text that the translator will conceptually translate as one unit. Here is a simple example:
 
 >བྲམ་ཟེའི་ ཁྱེའུ་ ཉེ་ རྒྱལ་ དབེན་པ་ ལ་ དགའ་ བས་ གནས་ མལ་ དགོན་པར་ སོང་ སྟེ །<br>
 >As the young brahmin Upatiṣya enjoyed solitude, he had gone to live in the forest,
@@ -62,15 +62,15 @@ A good way of thinking about segments in terms of length, is to read the passage
 
 ### Placing Segment Breaks According to Conjugated Verbs:
 
-Because in Tibetan, the typical grammatical order is *subject*, *object*, *verb*, a single clause always ends in an inflected verb (inflected as past, present, future, etc,). These verbs need to be the focal point for determining when a break should and should not occur between any two clauses. Therefore the process for segmenting the Tibetan generally involves:
+Because in Tibetan, the typical grammatical order is *subject*, *object*, *verb*, a single clause always ends in an inflected verb (inflected into the past, present, future, etc.). These verbs need to be the focal point for determining when a break should and should not occur between any two clauses. Therefore the process for segmenting the Tibetan generally involves:
 - **1)** reading through the text and stopping to inspect each inflected verb,
 - **2)** determining if the clause governed by that verb along with all of its own grammatical adjuncts can stand on its own and doesn’t depend on the clause following it to determine its meaning, or vice versa.
 
 If the answer to 2) is yes, then a break should be added after that clause. Note that it will almost always include an additional particle following the conjugated verb whether it be a case particle (གིས་, གི་, ནས་, ན་, -ས་, etc…) or non-case particle(s) (ཡང་, སྟེ་, དེ་, ན་ཡང་ etc...) which should also be included in the segment. This final particle will also need to be considered, as it will be an important factor for determining the relationship between the preceding clause and the one following it.
 
-I avoid calling these segments “independent clauses” because the presence of this final particle following the conjugated verb would actually, in most all cases, make the clause a dependent one if it were following the rules of English grammar. But in principle, the segment should be able to stand on its own; the segment should include all the essential adverbs, locatives, and other adjuncts that are directly associated with the action of the verb. 
+I avoid calling these segments “independent clauses” because the presence of this final particle following the inflected verb would actually, in most all cases, make the clause a dependent one if it the Tibetan particles were forced into the parameters of English grammar. But in principle, any one segment should be able to stand on its own; the segment should include all the essential adverbs, locatives, and other adjuncts that are directly associated with the action of the verb. 
 
-Here are a few examples of completed segments created using this methodology:
+Here are a few examples of segments created using this methodology:
 
 
 >དེ་ནས་ བྱང་ཆུབ་ སེམས་དཔའ་ འཕགས་པ་ སྤྱན་རས་ གཟིགས་ དབང་ཕྱུག་ དང་ །_ བྱང་ཆུབ་ སེམས་དཔའ་ ལག་ ན་ རྡོ་རྗེ་ ཏིང་ངེ་འཛིན་ དེ་ལས་ ལངས་ ནས་<br>
@@ -94,23 +94,23 @@ Here are a few examples of completed segments created using this methodology:
 >བཅོམ་ལྡན་འདས་ དེ་བཞིན་ གཤེགས་པ འི་ གཟི་བརྗིད་ དང་ རྫུ་འཕྲུལ་ གྱི་ མཐུ ས་ བྱང་ཆུབ་ སེམས་དཔའ་ སེམས་དཔའ་ ཆེན་པོ་ དང་ །_ ཉན་ཐོས་ ཆེན་པོ་ དང་ །_ ལྷ་ དང་ །_ ཀླུ་ དང་ །_ གནོད་སྦྱིན་ དང་ །_ དྲི་ཟ་ དང་ །_ ལྷ་མ་ ཡིན་ དང་ །_ ནམ་མཁའ་ ལྡིང་ [146b]དང་ །_ མི འམ་ ཅི་ དང་ །_ ལྟོ་འཕྱེ་ ཆེན་པོ་ དང་ །_ རྒྱལ་པོ་ དང་ །_ བློན་པོ་ དང་ །_ བྲམ་ཟེ་ དང་ །_ ཁྱིམ་བདག་ དང་ །_ དགེ་སློང་ དང་ །_ དགེ་སློང་ མ་ དང་ །_ དགེ་བསྙེན་ དང་ །_ དགེ་བསྙེན་མ་ རྣམས་ མང་ དུ་ འདུས་ སོ །_།<br>
 >Blessed One, the bodhisattva mahāsattvas, the great śrāvakas, gods, nāgas, yakṣas, gandharvas, asuras, garuḍas, [146.b] kinnaras, mahoragas, kings, ministers, brahmins, householders, monks, nuns, and male and female lay vow holders have gathered here in great numbers through the strength of the Tathāgata’s majesty and supernatural powers.”
 
-You may notice with these examples that there are some gray areas when determining when an adjectival clause is considered to be an adjunct to an adjacent clause. In such cases you should use your own judgment as to when a clause should be split. In such consideration the length of the clause should also be taken into consideration; an exceedingly long TM segment will be less useful as a resource. However, when a long list of nouns, are the subject or object of a verb as in the last segment in the example above, then these need to be joined with their governing verb for the segment to be correctly understood, even if it is quite long. 
+You may notice with these examples that there are some gray areas when determining when an adjectival clause is considered to be an adjunct to an adjacent clause. In such cases you should use your own judgment as to when a clause should be split. In such consideration the length of the clause should also be taken into consideration; an exceedingly long TM segment will be less useful as a resource. However, when a long list of nouns is the subject or object of a verb as in the last segment in the example above, then these need to be joined with their governing verb for the segment to be correctly understood, even if it is quite long. 
 
-Note that the final conjugated verb is always followed by any particle that immediately follows it. Also, if the segment ends on a double *shad*, the break should always occur after the second and final *shad*, as seen in the examples above. This follows the Tibetan rules of grammar, and we should never see a *shad* occuring at the beginning of a segment.
+Note that the final conjugated verb is almost always to be followed by any particle that immediately follows it. Also, if the segment ends on a double *shad*, “།_།”, the break should always occur after the second and final *shad*, as seen in the examples above. This follows the Tibetan rules of grammar, and we should never see a *shad* occuring at the beginning of a segment.
 
 ### Segmenting from the Perspective of the Tibetan’s Own Grammar:
 
-As mentioned, the segmentation of the TMs should be governed by the Tibetan grammar rather than the punctuation and grammar found in its  English translation. This is because the TMs will be recalled in future translation projects and we want to make them universally applicable to any new translation project. If the Tibetan is segmented like this in a consistent way, then when a new text to be translated on a CAT platform like OmegaT is run through the script and segmented following this same methodology, there will be optimal fuzzy matching from the TM data.
+As mentioned, the segmentation of the TMs should be governed by the Tibetan grammar rather than the punctuation and grammar found in its  English translation. This is because the TMs will be recalled in future translation projects and we want to make them universally applicable to any new translation project. If the Tibetan is segmented like this in a consistent way, then when a new text to be translated on a CAT platform like OmegaT is run through the script and segmented following this same methodology, the TM data will yield the optimal amount of matches.
 
 Therefore, the process of editing the segments should disregard the periods, phrasing or other grammatical aspects found in the English translation. Of course, the English translation will often naturally match up with the Tibetan segmentation, but we want to avoid taking too many cues from the English when determining when and when not to break. That being said, reading the English will be helpful for understanding the Tibetan text and finding where its own “complete thoughts” start and end. Especially if your Tibetan reading skills are still developing, then following the Tibetan by reading along with the English will be essential for the TM editing process. 
 
-This does present an obvious challenge when the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. In this situation there is a simple solution involving duplicating and bracketing the English; it is described in detail along with some examples in section [2.C below, on editing the English segmentation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments).
+Giving preference to the Tibetan grammar does present an obvious challenge when the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. In this situation there is a simple solution involving duplicating and bracketing the English; it is described in detail along with some examples in section [2.iii.b below, on editing the English segmentation](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#separating-compounded-english-segments).
 
 ## ii Editing the Tibetan Segmentation:
 
-As mentioned the Tibetan and English .txt files that you will be aligning will first be pre-segmented with a script. For the Tibetan, a script is used that first word-tokenizes all the words and particles according to parts of speech and then creates segments with single line breaks after conjugated verb depending on what type of particle follows it.
+As mentioned the Tibetan and English .txt files that you will be aligning will first be pre-segmented with a script. For the Tibetan, a script is used that first word-tokenizes all the words and particles according to parts of speech and then creates segments with single line breaks after certain infected verbs depending on the types of particles following them.
 
-Ideally we want the script to do 70% of the work in terms of creating the breaks. A few of these breaks will need to be corrected and merged again either because it erroneously tokenized a verb or particle, or it broke at a conjunction that really needs to be joined with its following clause to be understood as a complete thought.
+Ideally we want the script to do 50-70% of the work in terms of creating the breaks. A few of these breaks will need to be corrected and merged again either because it erroneously tokenized a verb or particle, or it broke at a conjunction that really needs to be joined with its following clause to be understood as a complete thought.
 
 Then a few additional breaks will need to be added for conjunctions that are not broken by default, but *do* in fact mark the boundary of a complete thought.
 
@@ -118,23 +118,23 @@ Then a few additional breaks will need to be added for conjunctions that are not
 
 We will continue to update the script as we go, but generally the script will identify the conjugated verbs (i.e., *not* the nominalized ones containing the markers +པ་/བ་/པར་ etc...), and create a break under the following conditions:
 
-- A segment break will be made after a conjugated verb followed by a completion particle (རྫོགས་ཚིག) followed by a *shad* ། ending.
+- A segment break will be made after an inflected verb followed by a completion particle (རྫོགས་ཚིག) followed by a *shad* ། ending.
 
 > ཐམས་ཅད་ ཀྱང་ ཆོས་ ཉན་པ ར་ འདོད་པ ར་ གྱུར་ ཏོ །_།
 
-- A segment break will be made after a conjugated verb followed by a source case  ནས་ or ལས་ particle.
+- A segment break will be made after an inflected verb followed by a source case  ནས་ or ལས་ particle.
 
 > དེ་ནས་ དེ འི་ ཚེ་ ན་ ས་ ཆེ ར་ གཡོས་པ ར་ གྱུར་ ནས་
 
-- A segment break will be made after a conjugated verb followed by a continuative ལྷག་བཅས་ particle, སྟེ་, ཏེ་, or དེ་,  (note that the last one may be a demonstrative pronoun that has been misidentified by the script).
+- A segment break will be made after an inflected verb followed by a continuative ལྷག་བཅས་ particle, སྟེ་, ཏེ་, or དེ་,  (note that the last one may be a demonstrative pronoun that has been misidentified by the script).
 
 > དེ་ནས་ བཅོམ་ལྡན་འདས་ སེང་གེ འི་ ཁྲི་ དེ་ཉིད་ ལ་ བཞུགས་ ཏེ་
 
-- A segment break will be made after a conjugated verb followed by a ན་ case particle that will typically mark a conditional/temporal clause.
+- A segment break will be made after an inflected verb followed by a ན་ case particle that will typically mark a conditional/temporal clause.
 
 > མི་ ཅིག་ ནམ་མཁའ་ ལ་ མེ་ཏོག་ གཏོར་ ན་
 
-- A segment break will be made after a conjugated verb that has no particle following it.
+- A segment break will be made after an inflected verb that has a ། but no other particle following it.
 
 > ཡོངས་སུ་ མྱ་ངན་ ལས་ འདའ་བ་ ཡང་ སྟོན །_
 
@@ -166,7 +166,7 @@ Usually when the ablative particle ལས་/ནས་ is placed after a conjuga
 Also the ནས་ may indicate a stronger correlation between the preceding and following clauses. For instance the prior clause that may indicate the reason or place of the following one, or for some other reason the prior clause may be a necessary adjunct of the following one. Consider the following segments:
 
 > སེམས་ སྡུག་ ནས་* བུ་ ངུས །<br>
-> Having become unhappy, the boy cried.
+> Distraught, the boy cried.
 
 > བླ་མ་ དྲན་ ནས་* ཁོང་ བཤུམས །<br>
 > Remembering her guru, she wept.
@@ -231,7 +231,7 @@ Sometimes the conditional statement may be so brief that it should be included i
 > དེ་ དག་ བྱས་ ན་* མྱ་ ངན་ མེད །<br>
 > Then later you will have no regrets.
 
-To make such judgement calls, It is good to ask yourself whether the segment is a useful piece of information. Exceedingly short TMs of just a few syllables such as “དེ་ དག་ བྱས་ ན་ = Then later” certainly will not provide a translator with any useful information when it is recalled and need to be given more context to be a useful TM.
+To make such judgement calls, It is good to ask yourself whether the segment is a useful piece of information. Exceedingly short TMs of just a few syllables certainly will not provide a translator with any useful information when it is recalled, especially here when the translator has bent the meaning slightly with “དེ་ དག་ བྱས་ ན་ = Then later”. By itself, this doesn’t tell you anything, and needs to be given a bit more context to be a useful TM.
 
 ### **Short Series of Actions:**
 
@@ -308,7 +308,7 @@ For other non-case particles breaks may similarly be applied, but in each case b
 
 Note, here the segment before “འདས་ ནས་” was merged because the following verb “ལོན་” modifies it by indicating its location in time (thus the English translation “since”). 
 
-In general, try to apply the breaks to non-case particles less often, since these scenarios are often less clear, it’s best to avoid breaking on them if you have any doubts. But, if it is sensibly clear that a break should be there, go ahead and add it. Also, if a segment is getting very long, in the 40+ syllable range, it may be good to see if there are any of these additional breaks may be applied in a valid way.
+In general, try to apply the breaks to non-case particles less often, since these scenarios are often less clear, it’s best to avoid breaking on them if you have any doubts. But, if it is sensibly clear that a break should be there, go ahead and add it. Also, if a segment is getting very long, in the 40+ syllable range, it may be good to see if there are any of these additional breaks that may be applied in a valid way.
 
 In general we should not place breaks after nominalized verbs (+ -པ་/བ་/པར་ etc...). However, there are two cases where a break after a nominalized verb makes sense. Consider the two following cases:
 
@@ -353,11 +353,11 @@ There are sometimes long passages of text containing a continuous chain of nomin
 >ལྷ འི་ སེང་གེ འི་ ཁྲི་ དང་ ལྡན་པ །_ རིན་པོ་ཆེ་ དང་ །_ དར་ དང་ །_ མེ་ཏོག་ གི་ ཆུན་པོ་ རབ་ ཏུ་ དཔྱངས་པ །_ ལྷ འི་ དྲིལ་བུ འི་ སྒྲ ས་ བརྒྱན་པ ར་ གྱུར་ ཏེ<br>
 >It supported heavenly lion thrones with hanging garlands of jewels, cloth, and flowers, and was suffused with the sound of divine bells.
 
-This long descriptive passage can be separated into three themes “ground,” “trees,” “throne.” Although it can be debated whether the first two should go together. There should be a clearly distinguished theme for each segment that sensibly makes up a complete thought. You can break up large passages in this manner, but if you have any doubts, it is better to leave it as a larger segment.
+This long descriptive passage can be separated into three themes “ground,” “trees,” “throne.” Although it can be debated whether the first two should go together. There should be a clearly distinguished theme for each segment that sensibly makes up a complete thought. You can break up large passages in this manner, but if you have any doubts whether the segments might be misunderstood on their own, then it is better to leave it as a larger segment.
 
 ##  iii Editing English Segmentation:
 
-The following section explains all the guidelines regarding the English segments and how they should be matched to the Tibetan. Note that the script will add several references to the English including: folio references, [1.b], [2.a], etc…; milestone references, $1, $2, $3, etc…; and note references #1, #2, #3, etc.
+The following section explains all the guidelines regarding the English segments and how they should be matched to the Tibetan. Note that the script for the 84000 project will add several references to the English including: folio references, [1.b], [2.a], etc…; milestone references, $1, $2, $3, etc…; and note references #1, #2, #3, etc. (Other TM projects may wish to use similar notation, as these references may be converted into suitable markup in the finalized .tmx file)
 
 In general you can ignore these, except the note references will refer you to that endnote as it appears in the 84000 Reading Room, and it should be checked if you suspect there is an error or alternative source used in the passage (see instructions below).
 
@@ -406,11 +406,14 @@ The English must be matched to the segments as follows:
 >འཚོ་བ་ མ་རུངས་པ་ ནི་ སྐྲག་ མི་ འགྱུར ། _ །<br>
 >“Those of unwholesome livelihood have no fear,
 
-The actual order of the English segments is not important as long as they are completely contained in the Tibetan segments they are matched to.
+The order of the English segments as they appear from InterText is no issue, so long as they are completely correlated to the Tibetan segments they are matched to.
 
 ### Separating Compounded English Segments
 
-As has been mentioned, sometimes the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. Sometimes it makes sense to just bend the rules a little bit or make a larger segment, as long as the resultant TM isn’t too long and can be clearly understood. However, if not there is a solution: from InterText you should copy all of the English passage in which both of the Tibetan segments are intermingled, then paste that full passage into the alignment boxes for both Tibetan segments and add square brackets for any words that are not found in the Tibetan segment which the English is linked to.
+As has been mentioned, sometimes the English translation has compounded two Tibetan segments together and intermingled the words in the English, which would prevent you from being able to make a clean break. Sometimes it makes sense to just bend the rules a little bit or make a larger segment, as long as the resultant TM isn’t too long and can be clearly understood. However, if this can’t be done in an eloquent way, there is another solution: 
+
+1) From InterText you should copy the full English passage in which the Tibetan segments have been intermingled.
+2) Create a new translation unit in InterText (Edit → “Insert Element” or I) then paste a copy of that full passage into the new alignment box so the same passage is matched with both the Tibetan segments and add square brackets for any English words that are not found in the matched Tibetan segment.
 
 For example, consider the following four Tibetan segments which needs to be linked to the English passage:
 
@@ -434,6 +437,8 @@ Since each of these Tibetan segments is a complete clause with the final conjuga
 >
 >རྩེ་བ་ དང་ །_ དགའ་བ་ དང་ །_ བུད་མེད་ ཀྱི་ བཞད་གད་ དང་ །_ ཀུ་རེ་ དང་ །_ དྲི་ དང་ །_ ཕྲེང་བ་ དང་ །_ དགའ་ ཞིང་ རྩེ་བ་ ཡང་ སྟོན །_། <br>
 >He manifests [as being in the state of parinirvāṇa, as being born, as a universal monarch, and also] as someone joyful who is entertained by amusements and pleasures such as women’s laughter, play, perfume, and garlands.
+
+[You can see this process demonstrated in the InterText tutorial from minute 17:18.](https://youtu.be/crCsE3EezyY?t=1038)
 
 Note that the first three segments do not require the full English passage, it is sufficient to simply end the English passage when all the Tibetan words have been matched, however the last segment requires the full passage in order to state the verb “manifests”, “སྟོན་” as it is stated in the Tibetan.
 
@@ -468,7 +473,7 @@ Note this is contrary to the older version of the TM guidelines.
 We would like to keep a comprehensive and complete bitext of the translation in our record. Therefore all the text for both the Tibetan and English need to be complete in the .xml alignments file. As mentioned before, for phrases that are omitted in the English, it is permissible to leave empty entries in the Tibetan or English, e.g.:
 
 >འཇམ་དཔལ་ གྱིས་སྨྲས་པ །<br>
->
+>[Here the cell in the English column should be intentionally left blank]
 
 Presumably the English translator left out “Mañjuśrī said,” because they deemed it redundant or unnecessary in the English reading.
 
@@ -482,7 +487,7 @@ In addition to segmenting the TMs you should also be checking for and flagging a
 
 ### Marking Errors:
 
-While editing the TM segments, you may occasionally come across seeming translation errors in the published texts. 84000 publications go through a rigorous editorial review, but occasionally there may be some blatant translation errors. Since you are closely reviewing the Tibetan-English correlation, you are in an advantaged position for noticing errors that may have slipped through into the final publication.
+While editing the TM segments, you may occasionally come across seeming translation errors in the published texts. 84000 publications go through a rigorous editorial review, but occasionally there may be some translation errors. Since you are closely reviewing the Tibetan-English correlation, you are in an advantaged position for noticing errors that may have slipped through into the final publication.
 
 If you believe you have seen such an error, I have set up a shared google sheet where we can keep a record of them, and then at some point the editorial committee can review them and see if an update to the publication is necessary.
 
@@ -507,7 +512,7 @@ TM editors will be provided a link to the corrections spreadsheet.
 
 ### Alternative Sources:
 
-Sometimes there will be a sentence or phrase where the translator has used a different source then the Tibetan such as the Sanskrit, Chinese, or a Kangyur edition different from the Derge. Such instances should be declared in the translators introduction and notes. Please use the endnote references “#” to check for any alternate sources in the reading room, and if you find an alternative source add a ! character to the beginning of the *Tibetan* segment, and it will be reviewed when finalizing the text. Even though the TM will be matched to the Derge eKangyur, it may in fact still be a useful TM, however it definitely needs to be flagged if it is translated from an alternate source. Please match the segment as best you can, it is fine if all the words don’t match as long as it is flagged. For example:
+Sometimes there will be a sentence or phrase where the translator has used a different source then the Tibetan such as the Sanskrit, Chinese, or a Kangyur edition different from the Derge. Such instances should be declared in the translators introduction and notes. Please use the endnote references “#” to check the notes for any declared alternate sources in the reading room, and if you find an alternative source add a ! character to the beginning of the *Tibetan* segment, and it will be reviewed when finalizing the text. Even though the TM will be matched to the Derge eKangyur, it may in fact still be a useful TM, however it definitely needs to be flagged if it is translated from an alternate source. Please match the segment as best you can, it is fine if all the words don’t match as long as it is flagged. For example:
 
 >!བག་མེད་པ་ ཡི་ དབང་ དུ་མ་ འགྲོ་ ཞིག _།<br>
 >Do not fall under the power of delusion!#3
@@ -531,3 +536,4 @@ We would also like to hear from you if you have any feedback or suggestions for 
 
 A summary of these segmentation standards are outlined in this cheat sheet here. (TO BE ADDED)
 
+  
