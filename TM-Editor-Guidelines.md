@@ -142,6 +142,8 @@ We will continue to update the script as we go, but generally the script will id
 
 Just because the script makes a break does not mean it should be unequivocally accepted. You should still inspect each inflected verb to see whether that break makes sense. You can use your own judgment and common sense, but let’s examine some of the scenarios where you would want to correct the script by merging a break in the Tibetan.
 
+(Note, to merge two chunks of text into a single TM segment you simply need to place them into the same cell from InterText and they will be merged in the exported TM. You don’t need to merge the units themselves.)
+
 In the following examples an asterix “*” will represent a break created by the script:
 
 ### **Verb or Particle Misidentified by the Script:**
@@ -504,7 +506,7 @@ TM editors will be provided a link to the corrections spreadsheet.
 
 ### Alternative Sources:
 
-Sometimes there will be a sentence or phrase where the translator has used a different source then the Tibetan such as the Sanskrit, Chinese, or a Kangyur edition different from the Derge. Such instances should be declared in the translators introduction and notes. Please use the endnote references “#” to check the notes for any declared alternate sources in the reading room, and if you find an alternative source add a ! character to the beginning of the *Tibetan* segment, and it will be reviewed when finalizing the text. Even though the TM will be matched to the Derge eKangyur, it may in fact still be a useful TM, however it definitely needs to be flagged if it is translated from an alternate source. Please match the segment as best you can, it is fine if all the words don’t match as long as it is flagged. For example:
+Sometimes there will be a sentence or phrase where the translator has used a different source then the Tibetan such as Sanskrit, Chinese, or a Kangyur edition different from the Derge. Such instances should be declared in the translators introduction and notes. Please use the endnote references “#” to check the notes for any declared alternate sources in the reading room, and if you find an alternative source add a ! character to the beginning of the *Tibetan* segment, and it will be reviewed when finalizing the text. Even though the TM will be matched to the Derge eKangyur, it may in fact still be a useful TM, however it definitely needs to be flagged if it is translated from an alternate source. Please match the segment as best you can, it is fine if all the words don’t match as long as it is flagged. For example:
 
 >!བག་མེད་པ་ ཡི་ དབང་ དུ་མ་ འགྲོ་ ཞིག _།<br>
 >Do not fall under the power of delusion!#3
@@ -526,6 +528,5 @@ We would also like to hear from you if you have any feedback or suggestions for 
 
 ## vi Cheat Sheet
 
-A summary of these segmentation standards are outlined in this cheat sheet here. (TO BE ADDED)
-
+[A summary of these segmentation standards are outlined in this cheat sheet here.](https://docs.google.com/document/d/1Kz7TtOzROie7091KS8FFABB7VHRktv1Zchgmqtu5bdc/edit?usp=sharing)
   
