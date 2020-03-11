@@ -481,9 +481,7 @@ In addition to segmenting the TMs you should also be checking for and flagging a
 
 ### Marking Errors:
 
-While editing the TM segments, you may occasionally come across seeming translation errors in the published texts. 84000 publications go through a rigorous editorial review, but occasionally there may be some translation errors. Since you are closely reviewing the Tibetan-English correlation, you are in an advantaged position for noticing errors that may have slipped through into the final publication.
-
-If you believe you have seen such an error, I have set up a shared google sheet where we can keep a record of them, and then at some point the editorial committee can review them and see if an update to the publication is necessary.
+While editing the TM segments, you may occasionally come across seeming translation errors in the published texts. 84000 publications go through a rigorous editorial review, but occasionally there may be some translation errors, typos, or a section of text that was deleted by mistake. Since you are closely reviewing the Tibetan-English correlation, you are in an advantaged position for noticing errors that may have slipped through into the final publication.
 
 My hope is that the translations are well polished and this won't be necessary, but if you do believe you have found an error please first check:
 
@@ -500,9 +498,11 @@ If the answer to these three questions is no, then this is likely an error that 
 
 “darkness” is misspelled. This can be used to flag common typos as well. Please don’t correct the typo because it will need to be corrected in the publication as well, and we need to be able to see it specifically in order to do so.
 
+If the error is obvious, then adding the % flag should be sufficient; it will be reviewed, but you can also record the error in [this google sheet](https://docs.google.com/spreadsheets/d/14yYoNnVP6AitSvNjaSOyVNHErAttolzVjQDSjd196IA/edit?usp=sharing) if it seems to need a specific explanation. If you are uncertain if it is an error or not, you can err on the side of caution and flag it for review. 
+
 Note, that the editorial review process is slow, so it may take a while to correct the passage in the publication, but you will be making a beneficial contribution to the final publication of the Buddhavacana.
 
-TM editors will be provided a link to the corrections spreadsheet.
+[Again here is the link to the corrections spreadsheet.](https://docs.google.com/spreadsheets/d/14yYoNnVP6AitSvNjaSOyVNHErAttolzVjQDSjd196IA/edit?usp=sharing)
 
 ### Alternative Sources:
 
