@@ -19,7 +19,8 @@
         1. [Marking Errors](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#marking-errors)
         2. [Alternative Sources](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#alternative-sources) 
     5. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#v-judgment-calls) 
-    6. [Cheat Sheet](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-cheat-sheet)
+    6. [vi Aligning Texts That Were Translated From Alternate Sources (Sanskrit or Other)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-Aligning-Texts-That-Were-Translated-From-Alternate-Sources-(Sanskrit-or-Other))
+    7. [Cheat Sheet](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vii-cheat-sheet)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
@@ -528,7 +529,7 @@ We would also like to hear from you if you have any feedback or suggestions for 
 
 ## vi Aligning Texts That Were Translated From Alternate Sources (Sanskrit or Other)
 
-Occasionally some 84000 texts are translated primarily from a Sanskrit source rather than the Tibetan found in the Degé Kangyur. The translator will state the source they used in in the introduction, however I will alert you if this is the case for any TM assignment (otherwise you can disregard this section). 
+Occasionally some 84000 texts are translated primarily from a Sanskrit source rather than the Tibetan found in the Degé Kangyur. The translator will state the source they used in in the introduction, but I will alert you if this is the case for any TM assignment (otherwise you can disregard this section). 
  
 At some point we may begin creating Sanskrit-English alignments, but in the meantime although the Sanskrit source may differ, we have found that it is still worthwhile to create a Tibetan-English alignment, as these alignments may provide valuable clues for difficult passages. Note that as a TM editor, you do not need to actually know Sanskrit to work on these alternate source texts; however, there are some special instructions for creating these alignments that differs a bit from the regular guidelines described above:
 
@@ -536,7 +537,7 @@ At some point we may begin creating Sanskrit-English alignments, but in the mean
 
 For these texts with an alternate source we can presume that the "!" alternate source flag will be automatically applied to all the segments. Therefore, you do not need to worry about adding this flag, as it will be added by default when the alignment files are finalized. However it will be likely that you will see a lot of Tibetan or English text that has no correspondent source or target. 
 
-I've done the TMs for texts like this before, and since the Tibetans took such a literal approach to their translations back when they were written, the Kangyur often aligns with the English translation quite well despite this incongruity with the source. I think you will see that sometimes the text lines up quite nicely, but sometimes they are totally off or an omission all together. So basically your job as the aligner is to line up the segments that do align or closely align (in the 90-100% range) and for everything else just leave that cell, whether English or Tibetan, next to an empty corresponding cell. This causes the segment to be omitted in the final exported TMX file, but keeps the alignment recorded in our XML file.
+I've done the TMs for texts like this before, and since the Tibetans took such a literal approach to their translations back when they were written, the Kangyur often aligns with the English translation quite well despite this incongruity with the source. I think you will see that sometimes the text lines up quite nicely, but sometimes they are totally off or an omission all together. So basically your job as the aligner is to line up the segments that do align or closely align (in the 90-100% range) and for everything else just leave that cell, whether Tibetan or English, next to an empty cell in that corresponding row. This causes the segment to be omitted in the final exported TMX file, but keeps the alignment recorded in our XML file.
 
 So in some ways this process is easier because you don't need to worry about checking the notes or making any flags, but it does require you to use your own intuitive judgement. You should be thinking of the use of the final TMX file from the perspective of a translator recalling the TMs while working on a new project, when the TM is recalled it will include the default flag indicating that the TM is not a direct correlation and the translator will be aware of this. However, even if the TM isn't a direct match, it can still be quite a useful piece of information and shed some light on a difficult passage. That is why in this case I'm giving you an approximate (90-100%) leeway to create the match since the criteria here isn't necessary that the TM is a 100% match, but rather that it is a useful reference.
 
