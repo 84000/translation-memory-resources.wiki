@@ -19,7 +19,7 @@
         1. [Marking Errors](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#marking-errors)
         2. [Alternative Sources](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#alternative-sources) 
     5. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#v-judgment-calls) 
-    6. [vi Aligning Texts That Were Translated From Alternate Sources (Sanskrit or Other)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-Aligning-Texts-That-Were-Translated-From-Alternate-Sources-(Sanskrit-or-Other))
+    6. [Aligning Texts That Were Translated From Alternate Sources (Sanskrit or Other)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-aligning-texts-that-were-translated-from-alternate-sources-sanskrit-or-other)
     7. [Cheat Sheet](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vii-cheat-sheet)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
