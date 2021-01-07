@@ -21,6 +21,7 @@
     5. [Judgment Calls](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#v-judgment-calls) 
     6. [Aligning Texts That Were Translated From Alternate Sources (Sanskrit or Other)](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vi-aligning-texts-that-were-translated-from-alternate-sources-sanskrit-or-other)
     7. [Cheat Sheet](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#vii-cheat-sheet)
+    8. [A Note About Backing Up Alignment Files](https://github.com/84000/translation-memory-resources/wiki/TM-Editor-Guidelines#viii-a-note-about-backing-up-alignment-files)
 # 1. Instructions for Aligning TMs from Pre-Segmented Text Files Using InterText:
 
 To segment the texts we are using a convenient open source application called InterText. [You may download InterText here;](https://wanthalf.saga.cz/intertext) it is very light weight and it can be run locally on Windows, Mac OS, or Linux.
@@ -547,7 +548,7 @@ Likewise the "%" flag for dubious English should be overridden in the case of th
 
 [A summary of these segmentation standards are outlined in this cheat sheet here.](https://docs.google.com/document/d/1Kz7TtOzROie7091KS8FFABB7VHRktv1Zchgmqtu5bdc/edit?usp=sharing)
   
-### viii A Note About Backing Up Alignment Files
+## viii A Note About Backing Up Alignment Files
 
 When you create and begin editing an alignment on InterText, InterText doesn't edit the imported text files but creates three .xml files in a separate repository on your computer. InterText will save the files in this repository and you can open them from the menu "Alignment -> Open from repository". If you are working on a large text I recommend that you backup these files occasionally in case your computer crashes or such issues occur. The simplest way to do this is from the InterText menu "Alignment -> export". This will export 3 .xml files into a location you select. These three .xml files are essentially a snapshot of your current alignment and can be used to recover your work. To recover an alignment in this way, you will need to place all three files in the same directory and then from the InterText menu "Alignment -> import" navigate to the location of the 3 files and select the one that aligns the other two--in this case it will be the one with the ending "-bo.en.xml". It then automatically imports the alignment into the repository from the source and target contained in the two other .xml files.  
 
