@@ -547,3 +547,20 @@ Likewise the "%" flag for dubious English should be overridden in the case of th
 
 [A summary of these segmentation standards are outlined in this cheat sheet here.](https://docs.google.com/document/d/1Kz7TtOzROie7091KS8FFABB7VHRktv1Zchgmqtu5bdc/edit?usp=sharing)
   
+### viii A Note About Backing Up Alignment Files
+
+When you create and begin editing an alignment on InterText, InterText doesn't edit the imported text files but creates three .xml files in a separate repository on your computer. InterText will save the files in this repository and you can open them from the menu "Alignment -> Open from repository". If you are working on a large text I recommend that you backup these files occasionally in case your computer crashes or such issues occur. The simplest way to do this is from the InterText menu "Alignment -> export". This will export 3 .xml files into a location you select. These three .xml files are essentially a snapshot of your current alignment and can be used to recover your work. To recover an alignment in this way, you will need to place all three files in the same directory and then from the InterText menu "Alignment -> import" navigate to the location of the 3 files and select the one that aligns the other two--in this case it will be the one with the ending "-bo.en.xml". It then automatically imports the alignment into the repository from the source and target contained in the two other .xml files.  
+
+These three .xml files are small data files, so they can easily be saved by emailing them to yourself or saving them in a dropbox folder etc.
+
+**Important**
+
+I recommend that you save a backup of your current assignment before updating your operating system. It has been reporting that updating Mac OS have in some cases caused the InterText repository to be lost. However, if this happens please check with your manager, it may be the case that the repository is still located somewhere on your computer but has simply moved to a location that InterText is not able to locate.
+
+**InterText Updates**
+
+InterText was not developed by 84000 but is an opensource app created by a third party. Occasionally when you open InterText, it may prompt you to make an update. You should know that the current version of InterText supports all of needs for our 84000 TM project, so it isn't necessary to update. But if you do, you might make a backup of your files just in case. In one case, an editor reported that updating moved the repository and they needed to relocate it on their computer, after which it was preserved. 
+
+**Automatic Backups**
+
+If you are concerned about losing work, you could set up another app for creating automatic backups of the repository, it would just be a matter of locating the repository on your computer. The location of this directory is a bit odd, on PC it is located in User/AppData/Local/InterText (You will need to display "hidden" items to locate the "AppData" folder). The location should be similar on Mac OS (if you find it on your Mac please report it to me so I can add the location to these guidelines). You can also try searching your computer for the name of your alignment followed by ".bo.en.xml" e.g. "toh999.bo.en.xml".
